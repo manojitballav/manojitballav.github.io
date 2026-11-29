@@ -264,6 +264,23 @@
         #flightlog .fl-gone small { grid-column: 2; }
         #flightlog .fl-tip .fl-flag { width: 14px; height: 10px; margin-right: 6px; vertical-align: -1px; }
 
+        /* airline wall */
+        #flightlog .fl-airlines { display: grid; grid-template-columns: repeat(auto-fill, minmax(168px, 1fr)); gap: 14px; }
+        #flightlog .fl-al { font: inherit; text-align: left; color: inherit; cursor: pointer; padding: 20px 18px 18px; display: grid; gap: 4px; align-content: start; transition: transform .2s cubic-bezier(.16,1,.3,1), box-shadow .2s ease; }
+        #flightlog .fl-al:hover { transform: translateY(-2px); box-shadow: 0 0 0 0.5px rgba(0,0,0,0.04), 0 8px 24px rgba(0,0,0,0.08); }
+        #flightlog .fl-al:active { transform: scale(.98); }
+        #flightlog .fl-al:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+        #flightlog .fl-al .fl-logo { width: 52px; height: 52px; border-radius: 14px; margin-bottom: 12px; }
+        #flightlog .fl-al .fl-logo--txt { font-size: 15px; }
+        #flightlog .fl-al b { font-size: 15px; font-weight: 600; color: var(--ink); line-height: 1.3; }
+        #flightlog .fl-al .n { font-size: 13px; color: var(--muted); }
+        #flightlog .fl-al .n strong { color: var(--ink); font-weight: 600; }
+        #flightlog .fl-al .gone-tag { justify-self: start; margin-top: 8px; font-size: 11px; font-weight: 500; padding: 2px 8px; border-radius: 48px; border: 1px solid var(--line); color: var(--muted); }
+        #flightlog .fl-al.gone .fl-logo { filter: grayscale(.35); }
+        #flightlog .fl-filter-note { display: flex; align-items: center; gap: 10px; margin: -6px 0 18px; font-size: 14px; color: var(--muted); }
+        #flightlog .fl-filter-note[hidden] { display: none; }
+        #flightlog .fl-filter-note button { font: inherit; font-size: 13px; border: 1px solid var(--line); background: transparent; color: var(--accent); border-radius: 48px; padding: 4px 12px; cursor: pointer; }
+
         /* in the cabin */
         #flightlog .fl-cabin { display: grid; grid-template-columns: repeat(6, 1fr); gap: 16px; }
         #flightlog .fl-cabin .fl-tile { min-height: 220px; }
@@ -326,6 +343,9 @@
             #flightlog .fl-tile.route, #flightlog .fl-tile.airlines, #flightlog .fl-tile.sm { grid-column: auto; grid-row: auto; }
         }
         @media (max-width: 600px) {
+            #flightlog .fl-airlines { grid-template-columns: repeat(2, 1fr); gap: 10px; }
+            #flightlog .fl-al { padding: 16px 14px; }
+            #flightlog .fl-al .fl-logo { width: 44px; height: 44px; border-radius: 12px; }
             .flight-hero { padding: 100px 0 24px; }
             .flight-hero h1 { font-size: 2rem; }
             #flightlog .fl-stats { grid-template-columns: repeat(2, 1fr); }
@@ -422,7 +442,17 @@
             </div>
         </section>
 
-        <section class="section" id="fl-cabin-sec">
+        <section class="section" aria-labelledby="fl-al-h">
+            <div class="container">
+                <div class="section__header reveal">
+                    <span class="section__label">Airlines</span>
+                    <h2 class="section__title" id="fl-al-h">Every airline I've flown</h2>
+                </div>
+                <div class="fl-airlines fl-stagger reveal" id="fl-airlines"></div>
+            </div>
+        </section>
+
+        <section class="section section--gray" id="fl-cabin-sec">
             <div class="container">
                 <div class="section__header reveal">
                     <span class="section__label">The details</span>
@@ -432,7 +462,7 @@
             </div>
         </section>
 
-        <section class="section section--gray">
+        <section class="section" id="fl-list-sec">
             <div class="container">
                 <div class="section__header reveal">
                     <h2 class="section__title">Every flight</h2>
@@ -441,6 +471,7 @@
                     <label for="fl-q">Search by city, airport code, airline or flight number</label>
                     <input id="fl-q" type="search" placeholder="Hong Kong, 6E, CX624" autocomplete="off">
                 </div>
+                <div class="fl-filter-note" id="fl-al-note" hidden><span></span><button type="button" id="fl-al-clear">Show all airlines</button></div>
                 <div id="fl-log"></div>
                 <p class="fl-foot">Distances are great-circle estimates between airports. Times, delays and seat counts are approximate.</p>
             </div>
@@ -533,7 +564,7 @@
             'Jet Airways':'9W.svg', 'AirAsia India':'I5.svg', 'Cathay Dragon':'KA.svg'}; // defunct airlines: square icons cut from their Wikimedia logos
         const MONO = {'Go First':'G8', 'SpiceJet':'SG'}; // no logo file: code badge
         const flag = country => FLAG[country] ? `<img class="fl-flag" src="${IMG}flag-${FLAG[country]}.svg" alt="${esc(country)} flag" width="20" height="15" loading="lazy" decoding="async">` : '';
-        const logo = a => LOGO[a] ? `<img class="fl-logo" src="${IMG}al-${LOGO[a].includes('.') ? LOGO[a] : LOGO[a] + '.png'}" alt="" width="22" height="22" loading="lazy" decoding="async">`
+        const logo = (a, px = 22) => LOGO[a] ? `<img class="fl-logo" src="${IMG}al-${LOGO[a].includes('.') ? LOGO[a] : LOGO[a] + '.png'}" alt="" width="${px}" height="${px}" loading="lazy" decoding="async">`
             : `<span class="fl-logo fl-logo--txt" aria-hidden="true">${esc(MONO[a] || (a || '?').slice(0,2).toUpperCase())}</span>`;
         const plural = (n, w) => `${fmt(n)} ${w}${n === 1 ? '' : 's'}`;
 
@@ -820,6 +851,25 @@
                 <div class="fl-countries">${countryList.map(c => `<div>${flag(c)}${esc(c)}<em class="fl-num">${F.filter(f => AP[f.t].country === c).length}</em></div>`).join('')}</div>
                 ${FACTS.firstAbroad ? `<div class="s" style="margin-top:12px">First trip abroad: ${esc(FACTS.firstAbroad.city)}, ${FACTS.firstAbroad.when}</div>` : ''}</div>`;
 
+        /* airline wall: every airline, click to filter the list */
+        const goneSet = new Set((FACTS.defunct || []).map(g => g.a));
+        const alStats = {};
+        F.forEach(f => { if (!f.a) return; const y = +f.d.slice(0,4); const s = alStats[f.a] ||= {a: f.a, n: 0, y0: y, y1: y}; s.n++; s.y0 = Math.min(s.y0, y); s.y1 = Math.max(s.y1, y); });
+        $('#fl-airlines').innerHTML = Object.values(alStats).sort((x, y) => y.n - x.n || x.a.localeCompare(y.a)).map((s, i) =>
+            `<button type="button" class="fl-al fl-glass${goneSet.has(s.a) ? ' gone' : ''}" style="--i:${i}" data-airline="${esc(s.a)}" aria-label="${esc(s.a)}: ${plural(s.n, 'flight')}. Show these flights">
+                ${logo(s.a, 52)}<b>${esc(s.a)}</b>
+                <span class="n"><strong class="fl-num">${s.n}</strong> flight${s.n === 1 ? '' : 's'}</span>
+                <span class="n fl-num">${s.y0 === s.y1 ? s.y0 : `${s.y0} to ${s.y1}`}</span>
+                ${goneSet.has(s.a) ? '<span class="gone-tag">No longer flying</span>' : ''}
+            </button>`).join('');
+        let airline = '';
+        $('#fl-airlines').addEventListener('click', e => {
+            const b = e.target.closest('[data-airline]'); if (!b) return;
+            airline = b.dataset.airline; q.value = ''; year = 'all';
+            renderLog();
+            $('#fl-list-sec').scrollIntoView({behavior: reduce ? 'auto' : 'smooth', block: 'start'});
+        });
+
         /* in the cabin (aggregates only) */
         if (CABIN) {
             const C = 2 * Math.PI * 46, ring = CABIN.onTime / 100;
@@ -847,7 +897,10 @@
         const q = $('#fl-q');
         function renderLog() {
             const s = q.value.trim().toLowerCase();
-            const list = F.filter(f => (year === 'all' || f.d.startsWith(year)) &&
+            const note = $('#fl-al-note');
+            if (note) note.hidden = !airline;
+            if (airline && note) note.querySelector('span').innerHTML = `${logo(airline)} Showing ${esc(airline)} only`;
+            const list = F.filter(f => (year === 'all' || f.d.startsWith(year)) && (!airline || f.a === airline) &&
                 (!s || [f.f, f.t, AP[f.f].city, AP[f.t].city, f.a, f.n].join(' ').toLowerCase().includes(s)));
             if (!list.length) { $('#fl-log').innerHTML = '<p class="fl-empty">No flights match that search. Try a city name or an airport code.</p>'; return; }
             const by = {}; list.forEach(f => (by[f.d.slice(0,4)] ||= []).push(f));
@@ -862,6 +915,7 @@
             }).join('');
         }
         q.addEventListener('input', renderLog);
+        $('#fl-al-clear').addEventListener('click', () => { airline = ''; renderLog(); });
 
         /* reveal (matches the site's .reveal / .visible convention) */
         const io = new IntersectionObserver(entries => entries.forEach(en => {
