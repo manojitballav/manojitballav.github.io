@@ -131,6 +131,10 @@
         #flightlog .fl-map .ap.dim { opacity: .18; }
         #flightlog .fl-map .ap text { fill: var(--ink); font-size: 11px; font-weight: 700; font-family: 'Google Sans', sans-serif; }
         #flightlog .fl-map .ap text.sub { fill: var(--muted); font-weight: 400; font-size: 10px; }
+        /* phone-width map: the 1100-unit map renders ~3x smaller, so scale labels back up (--lk = units per screen px) and keep only main airports */
+        #flightlog .fl-map.compact .ap text { font-size: calc(var(--lk, 1) * 10px); }
+        #flightlog .fl-map.compact .ap text.sub, #flightlog .fl-map.compact .ap text.minor { display: none; }
+        #flightlog .fl-map.compact .ap circle { stroke-width: calc(var(--lk, 1) * 1.2px); }
         #flightlog .fl-tip { position: absolute; pointer-events: none; background: var(--tip-bg); color: var(--tip-ink); font-size: 12px; padding: 6px 12px; border-radius: 48px; opacity: 0; transform: translateY(4px); transition: opacity .15s, transform .15s; white-space: nowrap; }
         #flightlog .fl-tip.on { opacity: 1; transform: none; }
         #flightlog .fl-filter { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; padding: 16px; border-top: 1px solid var(--line); }
@@ -586,14 +590,15 @@
         const maxN = Math.max(...Object.values(routes).map(r => r.n));
         const tip = $('#fl-tip'), card = $('.fl-mapcard');
         const showTip = (evt, html) => { const r = card.getBoundingClientRect(); tip.innerHTML = html; tip.style.left = Math.min(evt.clientX - r.left + 14, r.width - 220) + 'px'; tip.style.top = (evt.clientY - r.top + 14) + 'px'; tip.classList.add('on'); };
-        const hideTip = () => tip.classList.remove('on');
+        const hideTip = e => { if (e && e.pointerType && e.pointerType !== 'mouse' && tipPinned) return; tip.classList.remove('on'); };
         const arcByKey = {};
         const arcEls = Object.values(routes).sort((a,b) => a.n - b.n).map(r => {
             const [x1,y1] = px(AP[r.a].lat, AP[r.a].lon), [x2,y2] = px(AP[r.b].lat, AP[r.b].lon);
             const mx = (x1+x2)/2, my = (y1+y2)/2, dx = x2-x1, dy = y2-y1, len = Math.hypot(dx,dy);
             const bend = Math.min(0.22, 14/len + 0.1);
             const p = el('path', {class:'arc', d:`M${x1},${y1} Q${mx - dy*bend},${my + dx*bend} ${x2},${y2}`, 'stroke-width': (1 + 3.2*Math.sqrt(r.n/maxN)).toFixed(2)}, arcsG);
-            p.addEventListener('pointermove', e => showTip(e, `${AP[r.a].city} and ${AP[r.b].city}: <b>${r.n}</b> flight${r.n>1?'s':''}`));
+            const arcTip = e => showTip(e, `${AP[r.a].city} and ${AP[r.b].city}: <b>${r.n}</b> flight${r.n>1?'s':''}`);
+            p.addEventListener('pointermove', arcTip); p.addEventListener('pointerdown', arcTip);
             p.addEventListener('pointerleave', hideTip);
             return arcByKey[r.k] = {r, p};
         });
@@ -607,12 +612,34 @@
             const g = el('g', {class:'ap', style:`--i:${i}`}, apG);
             el('circle', {cx:x, cy:y, r:(2.6 + 2.2*Math.sqrt(visits[c]/visits.BLR)).toFixed(2)}, g);
             const side = LABEL_SIDE[c] || 'r', tx = side === 'l' ? x-9 : x+9, anchor = side === 'l' ? 'end' : 'start', dy = LABEL_DY[c] || 0;
-            el('text', {x:tx, y:y+1+dy, 'text-anchor':anchor}, g).textContent = c;
+            const major = visits[c] >= 8 || (AP[c].country !== 'India' && c !== 'SZX');
+            el('text', {x:tx, y:y+1+dy, 'text-anchor':anchor, class: major ? '' : 'minor', 'data-cx': x.toFixed(1), 'data-anchor': anchor}, g).textContent = c;
             if (!NO_CITY.has(c) && (visits[c] >= 6 || AP[c].country !== 'India')) el('text', {x:tx, y:y+13+dy, 'text-anchor':anchor, class:'sub'}, g).textContent = AP[c].city;
-            g.addEventListener('pointermove', e => showTip(e, `${flag(AP[c].country)}${AP[c].city} (${c}): <b>${visits[c]}</b> takeoffs and landings`));
+            const apTip = e => showTip(e, `${flag(AP[c].country)}${AP[c].city} (${c}): <b>${visits[c]}</b> takeoffs and landings`);
+            g.addEventListener('pointermove', apTip); g.addEventListener('pointerdown', apTip);
             g.addEventListener('pointerleave', hideTip);
             return apByCode[c] = {c, g};
         });
+
+        /* phone-width map: readable labels */
+        const fitLabels = () => {
+            const w = svg.clientWidth || W, k = W / w;
+            svg.style.setProperty('--lk', k.toFixed(3)); svg.classList.toggle('compact', w < 640);
+            // keep big labels inside the map: flip to the other side of the dot if they would be clipped
+            svg.querySelectorAll('.ap text[data-cx]').forEach(t => {
+                const cx = +t.dataset.cx, home = t.dataset.anchor, gap = 9 * Math.max(1, k * 0.6);
+                const place = an => { t.setAttribute('text-anchor', an); t.setAttribute('x', an === 'end' ? cx - gap : cx + gap); };
+                place(home);
+                if (!t.getBBox) return;
+                const bb = t.getBBox();
+                if (bb.width && (bb.x < 2 || bb.x + bb.width > W - 2)) place(home === 'end' ? 'start' : 'end');
+            });
+        };
+        fitLabels(); if (window.ResizeObserver) new ResizeObserver(fitLabels).observe(svg);
+        /* touch: a tap shows the tooltip and it stays until the next tap elsewhere */
+        let tipPinned = false;
+        svg.addEventListener('pointerdown', e => { if (e.pointerType !== 'mouse') tipPinned = !!e.target.closest('.arc, .ap'); }, true);
+        document.addEventListener('pointerdown', e => { if (e.pointerType !== 'mouse' && !svg.contains(e.target)) { tipPinned = false; tip.classList.remove('on'); } });
 
         /* planes: dots gliding along routes; only while the map is on screen */
         const planeG = el('g', {'aria-hidden':'true'});
@@ -844,7 +871,7 @@
             if (en.target.id === 'fl-stats') countUp();
             if (en.target.id === 'fl-cabin') { const fg = $('.fl-ring .fg'); if (fg) fg.style.strokeDashoffset = fg.dataset.off; }
             io.unobserve(en.target);
-        }), {threshold: 0.15, rootMargin: '0px 0px -40px 0px'});
+        }), {threshold: 0, rootMargin: '0px 0px -10% 0px'}); // top edge entering view; ratio thresholds fail on tall blocks
         root.querySelectorAll('.reveal, .fl-stagger').forEach(n => io.observe(n));
         setHud(`${years[0]} to ${years.at(-1)}`, F);
         renderLog();

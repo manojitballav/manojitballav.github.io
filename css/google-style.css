@@ -1924,7 +1924,13 @@ p + p { margin-top: 16px; }
     display: flex;
   }
   .header__nav.open {
-    max-height: 500px;
+    /* fill the screen below the header and scroll if the menu is taller
+       (a fixed 500px clipped items once Tools was expanded) */
+    max-height: calc(100vh - 64px);
+    max-height: calc(100dvh - 64px);
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    -webkit-overflow-scrolling: touch;
     opacity: 1;
     transform: translateY(0);
     pointer-events: auto;

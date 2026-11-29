@@ -423,7 +423,7 @@
                     revealObserver.unobserve(entry.target);
                 }
             });
-        }, { threshold: 0.15, rootMargin: '0px 0px -40px 0px' });
+        }, { threshold: 0, rootMargin: '0px 0px -10% 0px' }); // fire when the top edge enters view; a ratio threshold never fires for content taller than ~6x the screen
 
         document.querySelectorAll('.reveal, .reveal--left, .reveal--right, .reveal--scale, .stagger-children').forEach(el => {
             revealObserver.observe(el);
