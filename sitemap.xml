@@ -21,6 +21,14 @@
   <priority>0.8</priority>
 </url>
 
+<!-- Flight Log -->
+<url>
+  <loc>https://manojitballav.com/flights.html</loc>
+  <lastmod>2026-11-29</lastmod>
+  <changefreq>monthly</changefreq>
+  <priority>0.6</priority>
+</url>
+
 <!-- Portfolio Page -->
 <url>
   <loc>https://manojitballav.com/portfolio.html</loc>

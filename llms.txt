@@ -71,7 +71,8 @@ Areas of expertise:
 
 ## Optional
 
+- [Flight Log](/flights.html): every flight since 2017 (159 flights, 292,256 km, 19 airports in India, Hong Kong, China, Japan, Singapore and Thailand) on one interactive map, with a year-by-year story, a replay of every flight in order, airlines, aircraft and on-time stats
 - Location: India
 - Industry: Consumer Electronics, Smart TV, CTV, Streaming, Display Technology
 - Company: Lumio (Circuit House Technologies)
-- Last Updated: October 2026
+- Last Updated: November 2026

@@ -231,6 +231,12 @@ Rankings:
 
 ---
 
+## Flight Log
+
+URL: https://manojitballav.com/flights.html
+
+An interactive log of every flight Manojit Ballav has taken since 2017: 159 flights covering 292,256 km (about 7.3 times around the Earth), 19 airports in 6 countries (India, Hong Kong, China, Japan, Singapore, Thailand). The page shows the routes on a map, tells the story year by year (2023 was the busiest year with 38 flights; the most flown route is Bengaluru to Delhi, 47 times), and can replay every flight in order. It also covers airlines flown (IndiGo most often, then Cathay Pacific), aircraft types, on-time performance and seat preference. Dates are shown to the month only.
+
 ## Contact Information
 
 - **Website:** https://manojitballav.com/
@@ -250,4 +256,4 @@ Rankings:
 - **Company:** Lumio (Circuit House Technologies)
 - **Industry:** Consumer Electronics, Smart TV, Connected TV, Streaming, AdTech, Display Technology
 - **Topics:** CTV, Smart TV, AI Advertising, FAST Channels, Display Panel Technology, TV Panel Types, OLED, Mini LED, QLED, QD-OLED, Product Management
-- **Last Updated:** October 2026
+- **Last Updated:** November 2026
