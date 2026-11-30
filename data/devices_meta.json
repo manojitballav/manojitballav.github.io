@@ -1,90 +1,246 @@
 {
-  "lastUpdated": "2026-11-27",
-  "newDevicesCount": 14,
+  "lastUpdated": "2026-11-30",
+  "newDevicesCount": 40,
   "newDevices": [
     [
-      "AWOL Vision",
-      "AWOL Valerion",
-      "fushishan",
-      "AWOL Valerion"
+      "Aiwa",
+      "AWTH1001",
+      "TABLETAWTH1001",
+      "AWTH1001"
     ],
     [
-      "AWOL Vision",
-      "Aetherion",
-      "yanshan",
-      "Aetherion"
+      "Aiwa",
+      "JA5-TBA0804",
+      "JA5-TBA0804",
+      "JA5-TBA0804"
     ],
     [
-      "Bluebird",
-      "S21",
-      "S21",
-      "S21"
+      "Aiwa",
+      "JA6-TBA0701",
+      "JA6-TBA0701",
+      "JA6-TBA0701"
     ],
     [
-      "Bluebird",
-      "X20",
-      "X20",
-      "X20"
+      "Apolosign",
+      "K103B",
+      "K103B",
+      "K103B"
     ],
     [
-      "COMMTEC",
-      "D1",
-      "D1",
-      "D1"
+      "Azeyou",
+      "AT1203",
+      "AT1203",
+      "AT1203"
     ],
     [
-      "DigitEdge",
-      "Pad12_pro",
-      "Pad12_pro",
-      "Pad12_pro"
+      "Blackview",
+      "ZENO 3",
+      "ZENO_3",
+      "ZENO 3"
     ],
     [
-      "FCNT",
-      "F-53G",
-      "F-53G",
-      "F-53G"
+      "Blu",
+      "BOLD N4",
+      "N0090",
+      "BOLD N4"
     ],
     [
-      "HUIHUANG",
-      "X10S",
-      "X10S",
-      "X11"
+      "Cubot",
+      "KINGKONG AX",
+      "KINGKONG_AX",
+      "KINGKONG_AX"
     ],
     [
-      "Hisense",
-      "LaserTV 4k",
-      "yanshan",
-      "LaserTV 4K"
+      "Cubot",
+      "KINGKONG X PRO",
+      "KINGKONG_X_PRO",
+      "KINGKONG X PRO"
     ],
     [
-      "Hisense",
-      "SmartTV 4K FFM SE",
-      "wutaishan",
-      "SmartTV 4K FFM SE"
+      "DeepHub",
+      "OPS_PC_MODULE",
+      "OPS_PC_MODULE",
+      "SA12"
     ],
     [
-      "MIRAY",
-      "TABM_P1095",
-      "TABM_P1095",
-      "TABM_P1095"
+      "ELO Touch",
+      "15in-I-Series-5-Value",
+      "15in-I-Series-5-Value",
+      "15in-I-Series-5-Value"
     ],
     [
-      "Relndoo",
-      "P90_A_US",
-      "P90_A",
-      "P90"
+      "FFFSMARTLIFE",
+      "F3T10WCE4",
+      "F3T10WCE4",
+      "F3T10-WCE4"
     ],
     [
-      "Ulefone",
-      "Armor 36 Pro",
-      "GQ5022AF4_A17",
-      "Armor 36 Pro"
+      "GeoPhone",
+      "geo_S5",
+      "geo_S5",
+      "Geo S5"
     ],
     [
-      "Ulefone",
-      "Armor 36 Ultra",
-      "GQ5022AF1",
-      "Armor 36 Ultra"
+      "HMD",
+      "HMD Vibe2 Pro 5G",
+      "MLD",
+      "HMD Vibe2 Pro 5G"
+    ],
+    [
+      "Hotwav",
+      "A18 Pro Max",
+      "A18_Pro_Max",
+      "A18 Pro Max"
+    ],
+    [
+      "INNOVA",
+      "INNOVA",
+      "elliniko",
+      "INNOVA 4K SMART TV"
+    ],
+    [
+      "ITOS",
+      "IC-10XT",
+      "IC-10XT",
+      "IC-10XT"
+    ],
+    [
+      "Mengdash",
+      "M_Q58Pro",
+      "M_Q58Pro",
+      "M_Q58Pro"
+    ],
+    [
+      "Mobiwire",
+      "Calvary",
+      "Calvary",
+      "Calvary"
+    ],
+    [
+      "Mobiwire",
+      "TL5032",
+      "H5032U",
+      "TL5032"
+    ],
+    [
+      "Multilaser",
+      "DI01_M7_WIFI",
+      "DI01_M7_WIFI",
+      "DI1C_M7_WIFI"
+    ],
+    [
+      "Multilaser",
+      "DI01_M7_WIFI",
+      "DI01_M7_WIFI",
+      "M7_WIFI"
+    ],
+    [
+      "ONERugged",
+      "M195TE",
+      "M195TE",
+      "M195TE"
+    ],
+    [
+      "OnePlus",
+      "OnePlus Pad Go 2r Lite Edition",
+      "OP695CL1",
+      "OPD2621"
+    ],
+    [
+      "OnePlus",
+      "OnePlus Pad Go 2r",
+      "OP695CL1",
+      "OPD2607"
+    ],
+    [
+      "OnePlus",
+      "OnePlus Pad Go 2r",
+      "OP695CL1",
+      "OPD2608"
+    ],
+    [
+      "Oppo",
+      "Pad 5 Pro",
+      "OP6579L1",
+      "OPD2512"
+    ],
+    [
+      "Rogue mobile Inc",
+      "R55S",
+      "R55S",
+      "R55S"
+    ],
+    [
+      "SEBBE",
+      "SE8",
+      "SE8",
+      "SE8"
+    ],
+    [
+      "TAMBOARD",
+      "IFPD",
+      "oversea_v",
+      "TB_GQ86LDP"
+    ],
+    [
+      "Tecno",
+      "TECNO MEGAPAD 2",
+      "TECNO-T1103B",
+      "TECNO T1103B"
+    ],
+    [
+      "UnionTek",
+      "S65",
+      "S652",
+      "S65"
+    ],
+    [
+      "VID(CN)",
+      "GQ5020BH1",
+      "GQ5020BH1_VID",
+      "GQ5020BH1"
+    ],
+    [
+      "VID(CN)",
+      "GQ5020TH1",
+      "GQ5020TH1_VID",
+      "GQ5020TH1"
+    ],
+    [
+      "VILLAON",
+      "VILLAON Hyper 200",
+      "VILLAON-V6753L",
+      "VILLAON V6753L"
+    ],
+    [
+      "Vison",
+      "VS1688_EEA",
+      "VS1688",
+      "VS1688"
+    ],
+    [
+      "Whitedeer",
+      "KT1028A",
+      "KT1028",
+      "KT1028"
+    ],
+    [
+      "YesTeL",
+      "Y9",
+      "Y9",
+      "Y9"
+    ],
+    [
+      "kynecta",
+      "kynecta_A10",
+      "kynecta_A10",
+      "kynecta_A10"
+    ],
+    [
+      "raemond",
+      "M90_EEA_B",
+      "M90_EEA_B",
+      "M90"
     ]
   ]
 }
