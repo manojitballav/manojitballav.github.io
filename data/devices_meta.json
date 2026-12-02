@@ -1,246 +1,378 @@
 {
-  "lastUpdated": "2026-11-30",
-  "newDevicesCount": 40,
+  "lastUpdated": "2026-12-02",
+  "newDevicesCount": 62,
   "newDevices": [
     [
-      "Aiwa",
-      "AWTH1001",
-      "TABLETAWTH1001",
-      "AWTH1001"
+      "AORO",
+      "AORO_M8",
+      "AORO_M8",
+      "M8"
     ],
     [
-      "Aiwa",
-      "JA5-TBA0804",
-      "JA5-TBA0804",
-      "JA5-TBA0804"
+      "Acer",
+      "A70",
+      "A70",
+      "A70"
     ],
     [
-      "Aiwa",
-      "JA6-TBA0701",
-      "JA6-TBA0701",
-      "JA6-TBA0701"
+      "Adreamer (Shenzhen)",
+      "VirgoPad 10 Plus",
+      "VirgoPad_10_Plus",
+      "VirgoPad 10 Plus"
     ],
     [
-      "Apolosign",
-      "K103B",
-      "K103B",
-      "K103B"
+      "Airstandard",
+      "Air8X-EEA",
+      "Air8X-EEA",
+      "Air8X-EEA"
     ],
     [
-      "Azeyou",
-      "AT1203",
-      "AT1203",
-      "AT1203"
+      "Anyreal",
+      "A10",
+      "1928CL-JE-AR",
+      "A18 Pro"
+    ],
+    [
+      "Athesi",
+      "E550_EEA",
+      "E550_EEA",
+      "E550"
+    ],
+    [
+      "Atozee",
+      "CP31",
+      "CP31",
+      "FunPad"
+    ],
+    [
+      "BlackZone",
+      "Blackzone PRO",
+      "Blackzone_PRO",
+      "Blackzone PRO"
     ],
     [
       "Blackview",
-      "ZENO 3",
-      "ZENO_3",
-      "ZENO 3"
+      "LINK 3",
+      "LINK_3",
+      "LINK 3"
     ],
     [
-      "Blu",
-      "BOLD N4",
-      "N0090",
-      "BOLD N4"
+      "CORN",
+      "ClassyS27Ultra4G",
+      "ClassyS27Ultra4G",
+      "ClassyS27Ultra4G"
+    ],
+    [
+      "Callsky",
+      "Callsky_Cpad8",
+      "Callsky_Cpad8",
+      "Callsky_Cpad8"
+    ],
+    [
+      "Callsky",
+      "Callsky_Ctab8",
+      "Callsky_Ctab8",
+      "Callsky_Ctab8"
+    ],
+    [
+      "ClearTouch",
+      "CTI_NEXT_TDED_S10",
+      "rk3588_t",
+      "CTI_NEXT_TDED_S10"
     ],
     [
       "Cubot",
-      "KINGKONG AX",
-      "KINGKONG_AX",
-      "KINGKONG_AX"
+      "KINGKONG 12",
+      "KINGKONG_12",
+      "KINGKONG 12"
     ],
     [
-      "Cubot",
-      "KINGKONG X PRO",
-      "KINGKONG_X_PRO",
-      "KINGKONG X PRO"
+      "DARVEEN",
+      "RTC_M82",
+      "RTC_M82",
+      "RTC_M82"
     ],
     [
-      "DeepHub",
-      "OPS_PC_MODULE",
-      "OPS_PC_MODULE",
-      "SA12"
+      "Dcode",
+      "Cygnal Evo 2",
+      "DS_CL_Evo2",
+      "Cygnal Evo 2"
     ],
     [
-      "ELO Touch",
-      "15in-I-Series-5-Value",
-      "15in-I-Series-5-Value",
-      "15in-I-Series-5-Value"
+      "Doogee",
+      "Note56 Pro",
+      "1928CT-JE",
+      "Note56 Pro"
     ],
     [
-      "FFFSMARTLIFE",
-      "F3T10WCE4",
-      "F3T10WCE4",
-      "F3T10-WCE4"
+      "Doogee",
+      "Note56X Plus",
+      "1928SE-JF",
+      "Note56X Plus"
     ],
     [
-      "GeoPhone",
-      "geo_S5",
-      "geo_S5",
-      "Geo S5"
+      "Doogee",
+      "Note57 Plus",
+      "1928CL-A",
+      "Note57 Plus"
     ],
     [
-      "HMD",
-      "HMD Vibe2 Pro 5G",
-      "MLD",
-      "HMD Vibe2 Pro 5G"
+      "Doogee",
+      "Note57 Plus",
+      "1928CL-JF",
+      "Note57 Plus"
+    ],
+    [
+      "ENV(EC)",
+      "ENV_TAB_Pro_Max",
+      "ENV_TAB_Pro_Max",
+      "ENV TAB Pro Max"
+    ],
+    [
+      "FOXXD",
+      "FOXXD A67X",
+      "BGO",
+      "A67X"
+    ],
+    [
+      "FUNPAD",
+      "POS_MP1",
+      "POS_MP1",
+      "POS_MP1"
+    ],
+    [
+      "GDL(BD)",
+      "Note_Air",
+      "Note_Air",
+      "Note Air"
+    ],
+    [
+      "Handetec",
+      "F3_US",
+      "F3_US",
+      "F3"
+    ],
+    [
+      "Hiking",
+      "S96",
+      "S96",
+      "S96"
     ],
     [
       "Hotwav",
-      "A18 Pro Max",
-      "A18_Pro_Max",
-      "A18 Pro Max"
-    ],
-    [
-      "INNOVA",
-      "INNOVA",
-      "elliniko",
-      "INNOVA 4K SMART TV"
+      "A17 Pro Max",
+      "A17ProMax",
+      "A17 Pro Max"
     ],
     [
       "ITOS",
-      "IC-10XT",
-      "IC-10XT",
-      "IC-10XT"
+      "IC-62S",
+      "IC-62S",
+      "IC-62S"
     ],
     [
-      "Mengdash",
-      "M_Q58Pro",
-      "M_Q58Pro",
-      "M_Q58Pro"
+      "Infinix",
+      "Infinix SMART 20e",
+      "Infinix-X6843",
+      "Infinix X6843"
     ],
     [
-      "Mobiwire",
-      "Calvary",
-      "Calvary",
-      "Calvary"
+      "Itel",
+      "itel A300",
+      "itel-A682L",
+      "itel A682L"
     ],
     [
-      "Mobiwire",
-      "TL5032",
-      "H5032U",
-      "TL5032"
+      "Itel",
+      "itel A300+",
+      "itel-A681L",
+      "itel A681L"
     ],
     [
-      "Multilaser",
-      "DI01_M7_WIFI",
-      "DI01_M7_WIFI",
-      "DI1C_M7_WIFI"
+      "Itel",
+      "itel POWER 80 5G",
+      "itel-P681N",
+      "itel P681N"
     ],
     [
-      "Multilaser",
-      "DI01_M7_WIFI",
-      "DI01_M7_WIFI",
-      "M7_WIFI"
+      "Itel",
+      "itel V52A",
+      "itel-A507LMO",
+      "itel A507LMO"
+    ],
+    [
+      "MAXLEGEN",
+      "M890-EEA",
+      "M890-EEA",
+      "M890-EEA"
+    ],
+    [
+      "MIRO",
+      "Miro A67",
+      "Miro_A67",
+      "Miro A67"
+    ],
+    [
+      "Movfast",
+      "Ranger3",
+      "MFT2561",
+      "Ranger3"
     ],
     [
       "ONERugged",
-      "M195TE",
-      "M195TE",
-      "M195TE"
+      "MT50C",
+      "MT50C",
+      "MT50C"
     ],
     [
-      "OnePlus",
-      "OnePlus Pad Go 2r Lite Edition",
-      "OP695CL1",
-      "OPD2621"
+      "Oukitel",
+      "OT6",
+      "OT6",
+      "OT6"
     ],
     [
-      "OnePlus",
-      "OnePlus Pad Go 2r",
-      "OP695CL1",
-      "OPD2607"
+      "Oukitel",
+      "OT6",
+      "OT6_Kids",
+      "OT6 Kids"
     ],
     [
-      "OnePlus",
-      "OnePlus Pad Go 2r",
-      "OP695CL1",
-      "OPD2608"
+      "PAX (CN)",
+      "A920Pro",
+      "UIS7681_A14",
+      "A920Pro"
     ],
     [
-      "Oppo",
-      "Pad 5 Pro",
-      "OP6579L1",
-      "OPD2512"
+      "PAX (CN)",
+      "A950",
+      "UIS7681_A14",
+      "A950"
     ],
     [
-      "Rogue mobile Inc",
-      "R55S",
-      "R55S",
-      "R55S"
+      "PAX (CN)",
+      "A960",
+      "UIS8581E_A14",
+      "A960"
+    ],
+    [
+      "RebotAi",
+      "A9",
+      "A9",
+      "A9"
     ],
     [
       "SEBBE",
-      "SE8",
-      "SE8",
-      "SE8"
+      "SE9",
+      "SE9",
+      "SE9"
     ],
     [
-      "TAMBOARD",
-      "IFPD",
-      "oversea_v",
-      "TB_GQ86LDP"
+      "SSmooth",
+      "Smooth_Note68",
+      "Smooth_Note68",
+      "Smooth Note 6.8"
+    ],
+    [
+      "SUPERSONIC",
+      "SC_5107",
+      "SC_5107",
+      "SC-5107"
+    ],
+    [
+      "SVITOO",
+      "P08_T1",
+      "P08_T",
+      "P08_T"
+    ],
+    [
+      "TABWEE",
+      "V90T_NEU",
+      "V90T",
+      "V90"
     ],
     [
       "Tecno",
-      "TECNO MEGAPAD 2",
-      "TECNO-T1103B",
-      "TECNO T1103B"
+      "TECNO MEGAPAD Pro",
+      "TECNO-T1201",
+      "TECNO T1201"
     ],
     [
-      "UnionTek",
-      "S65",
-      "S652",
-      "S65"
+      "Ulefone",
+      "Armor 37 Pro",
+      "GQ5023BF1_A17",
+      "Armor 37 Pro"
     ],
     [
-      "VID(CN)",
-      "GQ5020BH1",
-      "GQ5020BH1_VID",
-      "GQ5020BH1"
+      "Umidigi",
+      "UMIDIGI G9 5G",
+      "G9_5G",
+      "UMIDIGI G9 5G"
     ],
     [
-      "VID(CN)",
-      "GQ5020TH1",
-      "GQ5020TH1_VID",
-      "GQ5020TH1"
+      "Urovo",
+      "SP35",
+      "SP35",
+      "SP35"
     ],
     [
-      "VILLAON",
-      "VILLAON Hyper 200",
-      "VILLAON-V6753L",
-      "VILLAON V6753L"
+      "Veon",
+      "VEON",
+      "maniatika",
+      "VEON 4K UHDTV"
     ],
     [
-      "Vison",
-      "VS1688_EEA",
-      "VS1688",
-      "VS1688"
+      "Vortex",
+      "Vortex ZG65H",
+      "ZG65",
+      "ZG65H"
+    ],
+    [
+      "WOREGOO",
+      "M166-EEA",
+      "M166-EEA",
+      "M166-EEA"
+    ],
+    [
+      "Walton",
+      "ORBIT Y71",
+      "ORBIT_Y71",
+      "ORBIT Y71"
     ],
     [
       "Whitedeer",
-      "KT1028A",
-      "KT1028",
-      "KT1028"
+      "X7T_E",
+      "X7T",
+      "X7T"
     ],
     [
-      "YesTeL",
-      "Y9",
-      "Y9",
-      "Y9"
+      "Wise-Tech",
+      "NOTE17PROMAX",
+      "NOTE17PROMAX",
+      "NOTE17PROMAX"
     ],
     [
-      "kynecta",
-      "kynecta_A10",
-      "kynecta_A10",
-      "kynecta_A10"
+      "Wise-Tech",
+      "NOTE26",
+      "NOTE26",
+      "NOTE26"
     ],
     [
-      "raemond",
-      "M90_EEA_B",
-      "M90_EEA_B",
-      "M90"
+      "Wise-Tech",
+      "P19",
+      "P19",
+      "P19"
+    ],
+    [
+      "sincoole",
+      "Rugged_tablet_v7",
+      "Rugged_tablet_v7",
+      "Rugged_tablet_v7"
+    ],
+    [
+      "vivo",
+      "V80 FE",
+      "V2624",
+      "V2665"
     ]
   ]
 }
