@@ -1,450 +1,402 @@
 {
-  "lastUpdated": "2026-12-05",
-  "newDevicesCount": 74,
+  "lastUpdated": "2026-12-07",
+  "newDevicesCount": 66,
   "newDevices": [
     [
-      "ACE (Global)",
-      "buzz 9 Lite",
-      "buzz_9_Lite",
-      "buzz 9 Lite"
+      "5STAR",
+      "XPERIO_BD17_PRO_MAX",
+      "XPERIO_BD17_PRO_MAX",
+      "BD17 PRO MAX"
     ],
     [
-      "ACE (Global)",
-      "buzz Mini",
-      "buzz_Mini",
-      "buzz Mini"
+      "Advantage Air",
+      "PIC8GS16",
+      "PIC8GS16",
+      "PIC8GS16"
     ],
     [
-      "AGM Mobile",
-      "Android_Crest",
-      "Android_Crest",
-      "Android_Crest"
+      "Airstandard",
+      "Air8X",
+      "Air8X",
+      "Air8X"
     ],
     [
-      "AGM Mobile",
-      "Android_X",
-      "Android_X",
-      "Android_X"
+      "Anyreal",
+      "A10 Lite",
+      "1928CL-D-AR",
+      "A10 Lite"
     ],
     [
-      "ASTREX",
-      "VictoryII",
-      "VictoryII",
-      "VictoryII"
+      "Anyreal",
+      "A10 SE",
+      "1928CL-C-AR",
+      "A10 Lite"
+    ],
+    [
+      "Anyreal",
+      "A10 SE",
+      "1928CL-C-AR",
+      "A10 SE"
+    ],
+    [
+      "Anyreal",
+      "F10",
+      "M21SC-AR",
+      "F10"
+    ],
+    [
+      "Anyreal",
+      "F11",
+      "G1C-AR",
+      "F11"
+    ],
+    [
+      "BMobile",
+      "ROCKET_A1_TG06",
+      "Bmobile_ROCKET_A1_TG06",
+      "ROCKET_A1_TG06"
+    ],
+    [
+      "Bengal_Mobile",
+      "BG_Smart",
+      "BG_Smart",
+      "BG Smart"
+    ],
+    [
+      "Blackview",
+      "FORT 500",
+      "FOTR_500",
+      "FORT 500"
+    ],
+    [
+      "Blackview",
+      "ZENO 6",
+      "ZENO_6",
+      "ZENO 6"
+    ],
+    [
+      "Bundy Mobile",
+      "A66",
+      "A66",
+      "A66"
+    ],
+    [
+      "CENAVA",
+      "A80PT",
+      "A80PT",
+      "A80PT"
+    ],
+    [
+      "CORN",
+      "CPhone18ProMax4G",
+      "18ProMax4G",
+      "CPhone18ProMax4G"
+    ],
+    [
+      "CORN",
+      "ClassyS26UltraMax4G",
+      "ClassyS26UltraMax4G",
+      "ClassyS26UltraMax4G"
+    ],
+    [
+      "Cidea",
+      "CM1010_NEXA_PROMAX",
+      "CM1010_NEXA_PROMAX",
+      "CM1010_NEXA_PROMAX"
+    ],
+    [
+      "Cidea",
+      "CM11026_NEXA_ULTRA",
+      "CM11026_NEXA_ULTRA",
+      "CM11026_NEXA_ULTRA"
+    ],
+    [
+      "Cidea",
+      "CM831_NEXA_PRO",
+      "CM831_NEXA_PRO",
+      "CM831_NEXA_PRO"
+    ],
+    [
+      "Doogee",
+      "Blade30 Turbo",
+      "F3T",
+      "Blade30 Turbo"
+    ],
+    [
+      "Doogee",
+      "Blade30 Ultra",
+      "F3TS",
+      "Blade30 Ultra"
+    ],
+    [
+      "Doogee",
+      "Note57 Plus",
+      "1928CL-BF",
+      "Note57 Plus"
+    ],
+    [
+      "Doogee",
+      "Note57 Turbo",
+      "1928CL-BE",
+      "Note57 Turbo"
+    ],
+    [
+      "Doogee",
+      "Note57 Ultra",
+      "1928CL-BH",
+      "Note57 Ultra"
+    ],
+    [
+      "Doogee",
+      "V Max LR Pro",
+      "ZN139SH",
+      "V Max LR Pro"
+    ],
+    [
+      "Elisa",
+      "Elisa Elamus",
+      "SEI804EL",
+      "Elisa Elamus"
+    ],
+    [
+      "Emerson",
+      "EID_1062A",
+      "EID_1062A",
+      "EID-1062A"
     ],
     [
       "FOSSiBOT",
-      "C17 Pro",
-      "C17_Pro",
-      "C17 Pro"
+      "F120 Pro",
+      "F120_Pro",
+      "F120 Pro"
     ],
     [
-      "FOSSiBOT",
-      "S8 Pro",
-      "S8_Pro_EEA",
-      "S8 Pro"
+      "G-Tab",
+      "G9",
+      "G9_4",
+      "G9"
     ],
     [
-      "FOSSiBOT",
-      "S9 Pro",
-      "S9_Pro_EEA",
-      "S9 Pro"
+      "GDL(BD)",
+      "GigaX Y50",
+      "GigaX_Y50",
+      "GigaX Y50"
     ],
     [
-      "HMD",
-      "HMD G55",
-      "SLO2",
-      "HMD G55"
+      "Handetec",
+      "C6_US",
+      "C6_US",
+      "C6_US"
     ],
     [
-      "HMD",
-      "HMD NYX3",
-      "NYX3",
-      "HMD Rise 4G"
+      "Hotwav",
+      "A27 Ultra",
+      "A27_Ultra",
+      "A27 Ultra"
     ],
     [
-      "HMD",
-      "M-KOPA X30s",
-      "SLO2",
-      "M-KOPA X30s"
+      "Hyatta",
+      "M90",
+      "M90",
+      "M90"
     ],
     [
-      "HTC",
-      "Wildfire E6 Life",
-      "Wildfire_E6_Life",
-      "Wildfire E6 Life"
-    ],
-    [
-      "HTC",
-      "Wildfire E8 Life",
-      "Wildfire_E8_Life",
-      "Wildfire E8 Life"
-    ],
-    [
-      "Hammer",
-      "Hammer_Iron_7_Thermal",
-      "Iron_7_Thermal",
-      "Iron_7_Thermal"
-    ],
-    [
-      "Hammer",
-      "Hammer_Workpad_LTE",
-      "Hammer_Workpad_LTE",
-      "Workpad_LTE"
-    ],
-    [
-      "Helio",
-      "helio 26",
-      "helio_26",
-      "helio 26"
-    ],
-    [
-      "Helio",
-      "helio 41",
-      "helio_41",
-      "helio 41"
-    ],
-    [
-      "Icon",
-      "i500",
-      "i500",
-      "i500"
-    ],
-    [
-      "Inventus",
-      "CT5",
-      "Coral",
-      "CT5"
+      "Invens",
+      "Endure 1 Max",
+      "Endure_1_Max",
+      "Endure 1 Max"
     ],
     [
       "Itel",
-      "itel VistaTab go",
-      "itel-P08004L",
-      "itel P08004L"
-    ],
-    [
-      "Jubiter",
-      "A08 CORE",
-      "AJA08",
-      "A08 CORE"
-    ],
-    [
-      "Jubiter",
-      "K20_ROW",
-      "AJK20",
-      "K20"
-    ],
-    [
-      "KENSHI",
-      "101HZ1B",
-      "101HZ1B",
-      "101HZ1B"
-    ],
-    [
-      "KENSHI",
-      "101HZ1C",
-      "101HZ1C",
-      "101HZ1C"
+      "itel ATOM 1C 5G",
+      "itel-A681N",
+      "itel A681N"
     ],
     [
       "Karbonn",
-      "ZenZ",
-      "ZenZ",
-      "ZenZ"
+      "ZenZ ALPHA 5G",
+      "ZenZ_ALPHA_5G",
+      "ZenZ ALPHA 5G"
     ],
     [
-      "LT_Mobile",
-      "LT_8113",
-      "LT_8113",
-      "LT_8113"
+      "LAGENIO",
+      "Panther 18 Pro",
+      "Panther_18_Pro",
+      "Panther 18 Pro"
     ],
     [
-      "Littlepepper",
-      "XTM10",
-      "XTM10",
-      "XTM10"
+      "LOGIC",
+      "L65 Pro",
+      "L65_Pro",
+      "L65 Pro"
     ],
     [
-      "Maxcom",
-      "MS653",
-      "MS653",
-      "MS653"
+      "LOGIC",
+      "NEO_X1_PRO",
+      "NEO_X1_PRO",
+      "NEO_X1_PRO"
     ],
     [
-      "Maxwest",
-      "NITRO N68",
-      "MX-N68MM",
-      "NITRO N68"
+      "Lava",
+      "Shark 2 Pro 5G",
+      "LXX527",
+      "LAVA LXX527"
     ],
     [
-      "Maxwest",
-      "NITRO N69",
-      "MX-N69WW",
-      "NITRO N69"
+      "Lava",
+      "Shark 2 Pro 5G",
+      "LXX527",
+      "LAVA;LXX527"
     ],
     [
-      "Maxwest",
-      "NITRO N70",
-      "MX-N70WW",
-      "NITRO N70"
+      "Lava",
+      "Shark 2 pro 5G",
+      "LEX501",
+      "LAVA LEX501"
     ],
     [
-      "Movitel",
-      "M9118",
-      "M9118",
-      "M9118"
+      "Linkvil",
+      "Linkvil_Display",
+      "Linkvil_Display",
+      "Linkvil_Display"
     ],
     [
-      "NEXG",
-      "N78",
-      "NEXG_N78",
-      "N78"
+      "Melefon",
+      "Melefon 2",
+      "Melefon2",
+      "Melefon2"
     ],
     [
-      "Oukitel",
-      "C18_ROW",
-      "OUKITEL_C18_T310",
-      "OUKITEL C18"
+      "Mintt",
+      "M8",
+      "M8",
+      "M8"
     ],
     [
-      "Oukitel",
-      "C18_Ultra_EEA",
-      "C18_Ultra",
-      "C18 Ultra"
-    ],
-    [
-      "Oukitel",
-      "C62_A16_EEA",
-      "OUKITEL_C62",
-      "OUKITEL C62"
-    ],
-    [
-      "Oukitel",
-      "OUKITEL_C18_EEA",
-      "OUKITEL_C18",
-      "OUKITEL C18"
-    ],
-    [
-      "Oukitel",
-      "OUKITEL_C18_ROW",
-      "OUKITEL_C18",
-      "OUKITEL C18"
-    ],
-    [
-      "Oukitel",
-      "OUKITEL_C2_A2_EEA",
-      "OUKITEL_C2_A2",
-      "OUKITEL C2"
-    ],
-    [
-      "Oukitel",
-      "OUKITEL_C2_A2_ROW",
-      "OUKITEL_C2_A2",
-      "OUKITEL C2"
-    ],
-    [
-      "Oukitel",
-      "OUKITEL_C3_ROW",
-      "OUKITEL_C3",
-      "OUKITEL C3"
-    ],
-    [
-      "Oukitel",
-      "OUKITEL_C5_ROW",
-      "OUKITEL_C5",
-      "OUKITEL C5"
-    ],
-    [
-      "Oukitel",
-      "P6_Plus_EEA",
-      "OUKITEL_P6_Plus",
-      "P6 Plus"
-    ],
-    [
-      "Oukitel",
-      "WP60_Pro_EEA",
-      "WP60_Pro",
-      "WP60 Pro"
-    ],
-    [
-      "Oukitel",
-      "WP70_Ultra_EEA",
-      "WP70_Ultra",
-      "WP70 Ultra"
+      "OROD",
+      "M40",
+      "M40",
+      "M40"
     ],
     [
       "Philips",
-      "T8017",
-      "T8017",
-      "OmniTab 2"
+      "S7222",
+      "S7222",
+      "S7222"
     ],
     [
-      "Philips",
-      "T8017",
-      "T8017",
-      "T8017"
+      "Pritom",
+      "M10_A02_Kids_USA",
+      "M10_A02_Kids_USA",
+      "M10"
     ],
     [
-      "Pixus",
-      "Pixus_PocketTab",
-      "PocketTab",
-      "Pixus_PocketTab"
+      "Pritom",
+      "M10_A02_USA",
+      "M10_A02_USA",
+      "M10"
     ],
     [
-      "RADDY",
-      "Raddy Prime",
-      "Raddy_P1",
-      "Raddy P1"
-    ],
-    [
-      "RADDY",
-      "Raddy Pro",
-      "Raddy_ST2",
-      "Raddy ST2"
+      "Pritom",
+      "V10",
+      "L10_006",
+      "L10"
     ],
     [
       "RADDY",
-      "Raddy X",
-      "Raddy_ST1",
-      "Raddy ST1"
+      "Raddy_Aqua_Pro",
+      "Raddy_Aqua_Pro",
+      "Raddy Aqua Pro"
     ],
     [
-      "SPECTRA",
-      "Spectra A4",
-      "Spectra_A4",
-      "Spectra_A4"
+      "RADDY",
+      "Raddy_Aqua_Pro",
+      "Raddy_Aqua_Pro",
+      "Raddy_Aqua_Pro"
     ],
     [
-      "SPECTRA",
-      "Spectra J5",
-      "Spectra_J5",
-      "Spectra_J5"
+      "SEGO",
+      "Orbit O2",
+      "Orbit_O2",
+      "O2"
     ],
     [
-      "SPECTRA",
-      "Spectra J6",
-      "Spectra_J6",
-      "Spectra_J6"
+      "SEGO",
+      "The_One",
+      "The_One",
+      "The_One"
     ],
     [
-      "SkyEvolve",
-      "EVO_A10",
-      "EVO_A10",
-      "EVO A10"
+      "Sunelan",
+      "Sunelan_S818",
+      "Sunelan_S818",
+      "S818"
     ],
     [
-      "SkyEvolve",
-      "EVO_A11",
-      "EVO_A11",
-      "EVO A11"
+      "Sunelan",
+      "Sunelan_S827",
+      "Sunelan_S827",
+      "S827"
     ],
     [
-      "SkyEvolve",
-      "EVO_A11",
-      "EVO_A11",
-      "SKY EVO A11"
+      "Techview",
+      "S18Pro",
+      "S18Pro",
+      "S18Pro"
     ],
     [
-      "Symphony",
-      "Innova 50",
-      "innova_50",
-      "innova 50"
-    ],
-    [
-      "Symphony",
-      "Max 100",
-      "MAX_100",
-      "MAX 100"
-    ],
-    [
-      "TECHLIFE",
-      "TLPADX01",
-      "TLPADX01",
-      "TLPADX01"
+      "Telaeris",
+      "Telaeris-XPID210",
+      "Telaeris-XPID210",
+      "Telaeris-XPID210"
     ],
     [
       "Ulefone",
-      "Armor 22 Pro",
-      "GQ3115TF12_MTN",
-      "Armor 22 Pro"
+      "Armor 37",
+      "GQ5023TF1",
+      "Armor 37"
     ],
     [
-      "Unnecto",
-      "Neo One",
-      "Neo_One",
-      "Neo One"
+      "Umidigi",
+      "UMIDIGI A18 Max",
+      "CPA2682",
+      "UMIDIGI A18 Max"
     ],
     [
-      "VID(CN)",
-      "GQ3115TF12",
-      "GQ3115TF12_VID",
-      "GQ3115TF12"
+      "Umidigi",
+      "UMIDIGI A75 Pro",
+      "CPA2653",
+      "UMIDIGI A75 Pro"
     ],
     [
-      "VID(CN)",
-      "GQ3116TF8",
-      "GQ3116TF8_VID",
-      "GQ3116TF8"
+      "Umidigi",
+      "UMIDIGI A75s",
+      "CPA2652",
+      "UMIDIGI A75s"
     ],
     [
-      "VID(CN)",
-      "IM-660",
-      "GR1001TF1_VID",
-      "IM-660"
+      "XGIMI",
+      "MoGo 2 Pro(New)",
+      "meghamalai",
+      "XK10T"
     ],
     [
-      "VILLAON",
-      "V658L-OP",
-      "VILLAON-V658L",
-      "VILLAON-V658L"
+      "Zynex",
+      "X109K_RU",
+      "X109K_RU",
+      "X109K_RU"
     ],
     [
-      "Vgo Tel",
-      "Onyx 4",
-      "QK_6325",
-      "Onyx 4"
+      "aigo",
+      "AIGO_Pad_13Pro",
+      "AIGO_Pad_13Pro",
+      "AIGO_Pad_13Pro"
     ],
     [
-      "Vgo Tel",
-      "Onyx 5",
-      "Onyx_5",
-      "Onyx 5"
-    ],
-    [
-      "Walton",
-      "XANON X3 Ultra",
-      "XANON_X3_ultra",
-      "XANON X3 ultra"
-    ],
-    [
-      "Walton",
-      "Y51",
-      "Orbit_Y51",
-      "Orbit Y51"
-    ],
-    [
-      "Walton",
-      "zenx Z4",
-      "zenxZ4",
-      "zenx Z4"
-    ],
-    [
-      "Wobble",
-      "WBSP26MT6A16F2",
-      "Wobble_Speed",
-      "WBSP26MT6A16F2"
-    ],
-    [
-      "Wobble",
-      "Wobble_One",
-      "Wobble_One",
-      "WB25SPMTA15P2"
-    ],
-    [
-      "ZTE",
-      "ZTE PAD SE",
-      "P310T01",
-      "T01-SE"
+      "sincoole",
+      "Rugged_tablet_v10",
+      "Rugged_tablet_v10",
+      "Rugged_tablet_v10_EEA"
     ]
   ]
 }
