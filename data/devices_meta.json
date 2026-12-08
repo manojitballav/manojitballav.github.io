@@ -1,402 +1,66 @@
 {
-  "lastUpdated": "2026-12-07",
-  "newDevicesCount": 66,
+  "lastUpdated": "2026-12-08",
+  "newDevicesCount": 10,
   "newDevices": [
     [
-      "5STAR",
-      "XPERIO_BD17_PRO_MAX",
-      "XPERIO_BD17_PRO_MAX",
-      "BD17 PRO MAX"
+      "BMAX",
+      "I11_Wifi",
+      "I11_Turbo",
+      "I11_Turbo"
     ],
     [
-      "Advantage Air",
-      "PIC8GS16",
-      "PIC8GS16",
-      "PIC8GS16"
+      "JMGO",
+      "JMGO Iris Ultra Max",
+      "shillong",
+      "KD11AX"
     ],
     [
-      "Airstandard",
-      "Air8X",
-      "Air8X",
-      "Air8X"
+      "JMGO",
+      "JMGO Iris Ultra",
+      "shillong",
+      "KD21AN"
     ],
     [
-      "Anyreal",
-      "A10 Lite",
-      "1928CL-D-AR",
-      "A10 Lite"
+      "JOVI",
+      "JOVI V80 FE",
+      "J2612",
+      "J2612"
     ],
     [
-      "Anyreal",
-      "A10 SE",
-      "1928CL-C-AR",
-      "A10 Lite"
+      "ProDVX",
+      "APPC_10Se",
+      "APPC_10Se",
+      "APPC-10Se"
     ],
     [
-      "Anyreal",
-      "A10 SE",
-      "1928CL-C-AR",
-      "A10 SE"
+      "REDMAGIC",
+      "NX819J_A",
+      "NX819J_A",
+      "NX819J"
     ],
     [
-      "Anyreal",
-      "F10",
-      "M21SC-AR",
-      "F10"
+      "SMARTVISION",
+      "SVID268",
+      "SVID268",
+      "SVID268"
     ],
     [
-      "Anyreal",
-      "F11",
-      "G1C-AR",
-      "F11"
+      "Smarti",
+      "Smarti_A16",
+      "Smarti_A16",
+      "Smarti_A16"
     ],
     [
-      "BMobile",
-      "ROCKET_A1_TG06",
-      "Bmobile_ROCKET_A1_TG06",
-      "ROCKET_A1_TG06"
+      "ZTE",
+      "Z2601",
+      "P963F66",
+      "Z2601"
     ],
     [
-      "Bengal_Mobile",
-      "BG_Smart",
-      "BG_Smart",
-      "BG Smart"
-    ],
-    [
-      "Blackview",
-      "FORT 500",
-      "FOTR_500",
-      "FORT 500"
-    ],
-    [
-      "Blackview",
-      "ZENO 6",
-      "ZENO_6",
-      "ZENO 6"
-    ],
-    [
-      "Bundy Mobile",
-      "A66",
-      "A66",
-      "A66"
-    ],
-    [
-      "CENAVA",
-      "A80PT",
-      "A80PT",
-      "A80PT"
-    ],
-    [
-      "CORN",
-      "CPhone18ProMax4G",
-      "18ProMax4G",
-      "CPhone18ProMax4G"
-    ],
-    [
-      "CORN",
-      "ClassyS26UltraMax4G",
-      "ClassyS26UltraMax4G",
-      "ClassyS26UltraMax4G"
-    ],
-    [
-      "Cidea",
-      "CM1010_NEXA_PROMAX",
-      "CM1010_NEXA_PROMAX",
-      "CM1010_NEXA_PROMAX"
-    ],
-    [
-      "Cidea",
-      "CM11026_NEXA_ULTRA",
-      "CM11026_NEXA_ULTRA",
-      "CM11026_NEXA_ULTRA"
-    ],
-    [
-      "Cidea",
-      "CM831_NEXA_PRO",
-      "CM831_NEXA_PRO",
-      "CM831_NEXA_PRO"
-    ],
-    [
-      "Doogee",
-      "Blade30 Turbo",
-      "F3T",
-      "Blade30 Turbo"
-    ],
-    [
-      "Doogee",
-      "Blade30 Ultra",
-      "F3TS",
-      "Blade30 Ultra"
-    ],
-    [
-      "Doogee",
-      "Note57 Plus",
-      "1928CL-BF",
-      "Note57 Plus"
-    ],
-    [
-      "Doogee",
-      "Note57 Turbo",
-      "1928CL-BE",
-      "Note57 Turbo"
-    ],
-    [
-      "Doogee",
-      "Note57 Ultra",
-      "1928CL-BH",
-      "Note57 Ultra"
-    ],
-    [
-      "Doogee",
-      "V Max LR Pro",
-      "ZN139SH",
-      "V Max LR Pro"
-    ],
-    [
-      "Elisa",
-      "Elisa Elamus",
-      "SEI804EL",
-      "Elisa Elamus"
-    ],
-    [
-      "Emerson",
-      "EID_1062A",
-      "EID_1062A",
-      "EID-1062A"
-    ],
-    [
-      "FOSSiBOT",
-      "F120 Pro",
-      "F120_Pro",
-      "F120 Pro"
-    ],
-    [
-      "G-Tab",
-      "G9",
-      "G9_4",
-      "G9"
-    ],
-    [
-      "GDL(BD)",
-      "GigaX Y50",
-      "GigaX_Y50",
-      "GigaX Y50"
-    ],
-    [
-      "Handetec",
-      "C6_US",
-      "C6_US",
-      "C6_US"
-    ],
-    [
-      "Hotwav",
-      "A27 Ultra",
-      "A27_Ultra",
-      "A27 Ultra"
-    ],
-    [
-      "Hyatta",
-      "M90",
-      "M90",
-      "M90"
-    ],
-    [
-      "Invens",
-      "Endure 1 Max",
-      "Endure_1_Max",
-      "Endure 1 Max"
-    ],
-    [
-      "Itel",
-      "itel ATOM 1C 5G",
-      "itel-A681N",
-      "itel A681N"
-    ],
-    [
-      "Karbonn",
-      "ZenZ ALPHA 5G",
-      "ZenZ_ALPHA_5G",
-      "ZenZ ALPHA 5G"
-    ],
-    [
-      "LAGENIO",
-      "Panther 18 Pro",
-      "Panther_18_Pro",
-      "Panther 18 Pro"
-    ],
-    [
-      "LOGIC",
-      "L65 Pro",
-      "L65_Pro",
-      "L65 Pro"
-    ],
-    [
-      "LOGIC",
-      "NEO_X1_PRO",
-      "NEO_X1_PRO",
-      "NEO_X1_PRO"
-    ],
-    [
-      "Lava",
-      "Shark 2 Pro 5G",
-      "LXX527",
-      "LAVA LXX527"
-    ],
-    [
-      "Lava",
-      "Shark 2 Pro 5G",
-      "LXX527",
-      "LAVA;LXX527"
-    ],
-    [
-      "Lava",
-      "Shark 2 pro 5G",
-      "LEX501",
-      "LAVA LEX501"
-    ],
-    [
-      "Linkvil",
-      "Linkvil_Display",
-      "Linkvil_Display",
-      "Linkvil_Display"
-    ],
-    [
-      "Melefon",
-      "Melefon 2",
-      "Melefon2",
-      "Melefon2"
-    ],
-    [
-      "Mintt",
-      "M8",
-      "M8",
-      "M8"
-    ],
-    [
-      "OROD",
-      "M40",
-      "M40",
-      "M40"
-    ],
-    [
-      "Philips",
-      "S7222",
-      "S7222",
-      "S7222"
-    ],
-    [
-      "Pritom",
-      "M10_A02_Kids_USA",
-      "M10_A02_Kids_USA",
-      "M10"
-    ],
-    [
-      "Pritom",
-      "M10_A02_USA",
-      "M10_A02_USA",
-      "M10"
-    ],
-    [
-      "Pritom",
-      "V10",
-      "L10_006",
-      "L10"
-    ],
-    [
-      "RADDY",
-      "Raddy_Aqua_Pro",
-      "Raddy_Aqua_Pro",
-      "Raddy Aqua Pro"
-    ],
-    [
-      "RADDY",
-      "Raddy_Aqua_Pro",
-      "Raddy_Aqua_Pro",
-      "Raddy_Aqua_Pro"
-    ],
-    [
-      "SEGO",
-      "Orbit O2",
-      "Orbit_O2",
-      "O2"
-    ],
-    [
-      "SEGO",
-      "The_One",
-      "The_One",
-      "The_One"
-    ],
-    [
-      "Sunelan",
-      "Sunelan_S818",
-      "Sunelan_S818",
-      "S818"
-    ],
-    [
-      "Sunelan",
-      "Sunelan_S827",
-      "Sunelan_S827",
-      "S827"
-    ],
-    [
-      "Techview",
-      "S18Pro",
-      "S18Pro",
-      "S18Pro"
-    ],
-    [
-      "Telaeris",
-      "Telaeris-XPID210",
-      "Telaeris-XPID210",
-      "Telaeris-XPID210"
-    ],
-    [
-      "Ulefone",
-      "Armor 37",
-      "GQ5023TF1",
-      "Armor 37"
-    ],
-    [
-      "Umidigi",
-      "UMIDIGI A18 Max",
-      "CPA2682",
-      "UMIDIGI A18 Max"
-    ],
-    [
-      "Umidigi",
-      "UMIDIGI A75 Pro",
-      "CPA2653",
-      "UMIDIGI A75 Pro"
-    ],
-    [
-      "Umidigi",
-      "UMIDIGI A75s",
-      "CPA2652",
-      "UMIDIGI A75s"
-    ],
-    [
-      "XGIMI",
-      "MoGo 2 Pro(New)",
-      "meghamalai",
-      "XK10T"
-    ],
-    [
-      "Zynex",
-      "X109K_RU",
-      "X109K_RU",
-      "X109K_RU"
-    ],
-    [
-      "aigo",
-      "AIGO_Pad_13Pro",
-      "AIGO_Pad_13Pro",
-      "AIGO_Pad_13Pro"
-    ],
-    [
-      "sincoole",
-      "Rugged_tablet_v10",
-      "Rugged_tablet_v10",
-      "Rugged_tablet_v10_EEA"
+      "iQOO",
+      "iQOO 16s",
+      "I2606",
+      "I2606"
     ]
   ]
 }

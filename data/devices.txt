@@ -4003,6 +4003,7 @@ BMAX
 	I11_S	=	=	0
 	I11_S_EEA	=	I11_S	0
 	I11_S_Pro	=	=	0
+	I11_Wifi	I11_Turbo	=	0
 	I12_A_Power	=	=	0
 	I13_LTE	=	=	0
 	I14	=	=	0
@@ -20997,6 +20998,8 @@ JMGO
 	C61A	holan	~	4
 	C62A	holan	~	4
 	H93A	songni	~	4
+	JMGO Iris Ultra	shillong	KD21AN	4
+	JMGO Iris Ultra Max	shillong	KD11AX	4
 	JMGO N3 Ultimate	shillong	K931AO	4
 	K62A	holan	~	4
 	K80A	holan	~	4
@@ -21015,6 +21018,7 @@ JOVI
 	JOVI V50 Lite 5G	V2440B	V2440	0
 	JOVI V70 5G	J2507	=	0
 	JOVI V80	J2607	=	0
+	JOVI V80 FE	J2612	=	0
 	JOVI X300 FE	J2505	=	0
 	JOVI X300 Ultra	J2510	=	0
 	JOVI Y19s	V2419B	V2425	0
@@ -36230,6 +36234,7 @@ Prixton
 	T9120_EEA	T9120	=	0
 ProDVX
 	APPC-10SLBe	rk3399_Android11	~	0
+	APPC_10Se	=	APPC-10Se	0
 ProGLP
 	SMIG_VI	=	=	0
 	SMIG_VII	=	=	0
@@ -36920,6 +36925,7 @@ REDLINE
 REDMAGIC
 	NP06J	PQ85P01_A	~	0
 	NX799J	=	=	0
+	NX819J_A	=	NX819J	0
 	REDMAGIC 11 Pro+	NX809J	=	0
 	红魔11 Air	NX799J	=	0
 REDTONE
@@ -38449,6 +38455,8 @@ SMART Technologies
 	SMART Board MX Series (V5)	groundhog	~	0
 	SMART Board® RX Series	groundhog	SMART Board Interactive Display	0
 	gxv4na	sherbet	SMART Board GX (V4) Plus Series NA	0
+SMARTVISION
+	SVID268	=	=	0
 SMART_KASSEL
 	ARGENTINA	SK3402	=	0
 	SK-5503AR	=	=	0
@@ -44034,6 +44042,7 @@ Smartfy
 	T702S	=	=	0
 Smarti
 	Smarti T2 plus	Smarti_T2_plus	~	0
+	Smarti_A16	=	=	0
 	Smarti_Gen_1	=	=	0
 	Smarti_Gen_2	=	=	0
 	Smarti_Gen_2_Plus	=	=	0
@@ -55982,6 +55991,7 @@ ZTE
 	Z2577	P615F02_A	~	0
 	Z2581	P615F03	~	0
 	Z2582	P615F04	~	0
+	Z2601	P963F66	~	0
 	Z3153V	Z3153	~	0
 	Z3351S	Z3351	~	0
 	Z3352CA	=	=	0
@@ -57716,6 +57726,7 @@ iQOO
 	iQOO 15R	I2508	=	0
 	iQOO 15T	PD2564	V2564A	0
 	iQOO 16	PD2606	V2606A	0
+	iQOO 16s	I2606	=	0
 	iQOO Neo 10	I2405	=	0
 	iQOO Neo 10	I2405	I2408	0
 	iQOO Neo10 Pro+	PD2463	V2463A	0
