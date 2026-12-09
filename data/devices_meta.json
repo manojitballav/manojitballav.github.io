@@ -1,66 +1,102 @@
 {
-  "lastUpdated": "2026-12-08",
-  "newDevicesCount": 10,
+  "lastUpdated": "2026-12-09",
+  "newDevicesCount": 16,
   "newDevices": [
     [
-      "BMAX",
-      "I11_Wifi",
-      "I11_Turbo",
-      "I11_Turbo"
+      "Blu",
+      "G42",
+      "G1250",
+      "G42"
     ],
     [
-      "JMGO",
-      "JMGO Iris Ultra Max",
-      "shillong",
-      "KD11AX"
+      "IWB(YC)",
+      "Interactive Whiteboard",
+      "IWBYC26",
+      "YC860IWB26C0001"
     ],
     [
-      "JMGO",
-      "JMGO Iris Ultra",
-      "shillong",
-      "KD21AN"
+      "Specktron",
+      "UDX_S2_Pro2",
+      "UDX_S2_Pro2",
+      "UDX_S2_Pro2_series"
     ],
     [
-      "JOVI",
-      "JOVI V80 FE",
-      "J2612",
-      "J2612"
+      "Teclast",
+      "P50T_YC_ROW",
+      "P50T_YC",
+      "P50T_YC"
     ],
     [
-      "ProDVX",
-      "APPC_10Se",
-      "APPC_10Se",
-      "APPC-10Se"
+      "Teclast",
+      "P50T_YC_US",
+      "P50T_YC",
+      "P50T_YC"
     ],
     [
-      "REDMAGIC",
-      "NX819J_A",
-      "NX819J_A",
-      "NX819J"
-    ],
-    [
-      "SMARTVISION",
-      "SVID268",
-      "SVID268",
-      "SVID268"
-    ],
-    [
-      "Smarti",
-      "Smarti_A16",
-      "Smarti_A16",
-      "Smarti_A16"
-    ],
-    [
-      "ZTE",
-      "Z2601",
-      "P963F66",
-      "Z2601"
+      "Telpo",
+      "TPS360C",
+      "TPS360C",
+      "TPS360C"
     ],
     [
       "iQOO",
-      "iQOO 16s",
-      "I2606",
-      "I2606"
+      "iQOO Pad Pro 8.8\"",
+      "DPD2653",
+      "iPA2693"
+    ],
+    [
+      "iQOO",
+      "iQOO Pad6 Pro",
+      "DPD2540",
+      "iPA2673"
+    ],
+    [
+      "iQOO",
+      "iQOO Z11 5G",
+      "I2514",
+      "I2514"
+    ],
+    [
+      "iQOO",
+      "iQOO Z11xa 5G",
+      "I2507",
+      "I2605"
+    ],
+    [
+      "iQOO",
+      "iQOO Z12 5G",
+      "I2604",
+      "I2604"
+    ],
+    [
+      "raemond",
+      "M70_US_B",
+      "M70_US_B",
+      "M70"
+    ],
+    [
+      "vivo",
+      "Pad SE 2s",
+      "DPD2424",
+      "PA2511"
+    ],
+    [
+      "vivo",
+      "T6 5G",
+      "V2626",
+      "V2652"
+    ],
+    [
+      "vivo",
+      "V80 Lite 5G",
+      "V2626",
+      "V2673"
+    ],
+    [
+      "vivo",
+      "X500",
+      "V2619",
+      "V2619"
     ]
   ]
 }
