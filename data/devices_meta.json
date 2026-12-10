@@ -1,102 +1,84 @@
 {
-  "lastUpdated": "2026-12-09",
-  "newDevicesCount": 16,
+  "lastUpdated": "2026-12-10",
+  "newDevicesCount": 13,
   "newDevices": [
     [
       "Blu",
-      "G42",
-      "G1250",
-      "G42"
+      "C11",
+      "C0350",
+      "C11"
     ],
     [
-      "IWB(YC)",
-      "Interactive Whiteboard",
-      "IWBYC26",
-      "YC860IWB26C0001"
+      "Blu",
+      "M10L",
+      "M0230",
+      "M10L"
     ],
     [
-      "Specktron",
-      "UDX_S2_Pro2",
-      "UDX_S2_Pro2",
-      "UDX_S2_Pro2_series"
+      "Digit",
+      "Sonic_Pro_PK",
+      "Sonic_pro",
+      "Digit Sonic Pro"
+    ],
+    [
+      "General_luxe",
+      "F17",
+      "F17",
+      "F17"
+    ],
+    [
+      "POCO",
+      "POCO C95 Pro",
+      "leedsa",
+      "2606FPC72L"
+    ],
+    [
+      "POCO",
+      "POCO C95 Pro",
+      "leedsa",
+      "2606FPC72Y"
+    ],
+    [
+      "Redmi",
+      "REDMI 17",
+      "leedsa",
+      "2606FRN72L"
+    ],
+    [
+      "Redmi",
+      "REDMI 17",
+      "leedsa",
+      "2606FRN72Y"
+    ],
+    [
+      "Techview",
+      "Tech_Pad_A13",
+      "Tech_Pad_A13",
+      "Tech_Pad_A13"
     ],
     [
       "Teclast",
-      "P50T_YC_ROW",
-      "P50T_YC",
-      "P50T_YC"
+      "T65_Y_EEA",
+      "T65_Y",
+      "T65_Y"
     ],
     [
       "Teclast",
-      "P50T_YC_US",
-      "P50T_YC",
-      "P50T_YC"
+      "T65_Y_ROW",
+      "T65_Y",
+      "T65_Y"
     ],
     [
-      "Telpo",
-      "TPS360C",
-      "TPS360C",
-      "TPS360C"
+      "Teclast",
+      "T65_Y_RU",
+      "T65_Y",
+      "T65_Y"
     ],
     [
-      "iQOO",
-      "iQOO Pad Pro 8.8\"",
-      "DPD2653",
-      "iPA2693"
-    ],
-    [
-      "iQOO",
-      "iQOO Pad6 Pro",
-      "DPD2540",
-      "iPA2673"
-    ],
-    [
-      "iQOO",
-      "iQOO Z11 5G",
-      "I2514",
-      "I2514"
-    ],
-    [
-      "iQOO",
-      "iQOO Z11xa 5G",
-      "I2507",
-      "I2605"
-    ],
-    [
-      "iQOO",
-      "iQOO Z12 5G",
-      "I2604",
-      "I2604"
-    ],
-    [
-      "raemond",
-      "M70_US_B",
-      "M70_US_B",
-      "M70"
-    ],
-    [
-      "vivo",
-      "Pad SE 2s",
-      "DPD2424",
-      "PA2511"
-    ],
-    [
-      "vivo",
-      "T6 5G",
-      "V2626",
-      "V2652"
-    ],
-    [
-      "vivo",
-      "V80 Lite 5G",
-      "V2626",
-      "V2673"
-    ],
-    [
-      "vivo",
-      "X500",
-      "V2619",
-      "V2619"
+      "Teclast",
+      "T65_Y_US",
+      "T65_Y",
+      "T65_Y"
     ]
   ]
 }

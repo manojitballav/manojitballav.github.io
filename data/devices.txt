@@ -5488,6 +5488,7 @@ Blu
 	BOLD_K12	K0230	BOLD K12	0
 	BOLD_K22	K0250	BOLD K22	0
 	C1	C190	~	0
+	C11	C0350	~	0
 	C2	C210	~	0
 	C4	C050	~	0
 	C4 2019	C070	~	0
@@ -5717,6 +5718,7 @@ Blu
 	Life One X3	L0150WW	~	0
 	M10L	M0178_ND	~	0
 	M10L	M0190WW	~	0
+	M10L	M0230	~	0
 	M10L PLUS	M0223	~	0
 	M10L PLUS	M0223_EX	~	0
 	M10L PLUS	M0223_ND	~	0
@@ -9579,6 +9581,7 @@ Digit
 	Sonic Lite	Sonic_Lite	~	0
 	Sonic_One	=	Sonic One	0
 	Sonic_Pro	Sonic_pro	Digit Sonic Pro	0
+	Sonic_Pro_PK	Sonic_pro	Digit Sonic Pro	0
 	Tab2	=	=	0
 	Titan_5G	=	Titan 5G	0
 DigitEdge
@@ -13161,6 +13164,7 @@ GeneralSupreme
 	Smart TV	dangni	AI PONT	2
 	Smart TV	longshan	AI PONT	2
 General_luxe
+	F17	=	=	0
 	F35	=	=	0
 	General_Luxe_E16	gle16	General Luxe E16	0
 	Shahin_III	=	SHAHIN III	0
@@ -34040,6 +34044,8 @@ POCO
 	POCO C85	dew	25078PC3EG	0
 	POCO C85 5G	tornado	2508CPC2BI	0
 	POCO C85x 5G	somalia	26020PC1AI	0
+	POCO C95 Pro	leedsa	2606FPC72L	0
+	POCO C95 Pro	leedsa	2606FPC72Y	0
 	POCO F2 Pro	lmi	~	0
 	POCO F3	alioth	M2012K11AG	0
 	POCO F3 GT	aresin	M2104K10I	0
@@ -37281,6 +37287,8 @@ Redmi
 	POCO F5	marblein	23049PCD8I	0
 	REDMI 15A 5G	somalia	2602BRNA4I	0
 	REDMI 15C 5G	tornado	2508CRN2BI	0
+	REDMI 17	leedsa	2606FRN72L	0
+	REDMI 17	leedsa	2606FRN72Y	0
 	REDMI 17 5G	steppe	26062RN92G	0
 	REDMI 17 5G	steppe	26062RN92I	0
 	REDMI 17C 5G	tornado	2607FRNEAG	0
@@ -48140,6 +48148,7 @@ Techview
 	S17Pro	=	=	0
 	S17Pro_Sub	=	=	0
 	S18Pro	=	=	0
+	Tech_Pad_A13	=	=	0
 	Techview_Tab_80_LTE	Tab_80_LTE	=	0
 Teclast
 	APEX_P10HD_PRO	=	=	0
@@ -48469,6 +48478,10 @@ Teclast
 	T65_EEA	T65	~	0
 	T65_L_ROW	T65_L	~	0
 	T65_ROW	T65	~	0
+	T65_Y_EEA	T65_Y	=	0
+	T65_Y_ROW	T65_Y	=	0
+	T65_Y_RU	T65_Y	=	0
+	T65_Y_US	T65_Y	=	0
 	T70Max_EEA	T70Max	=	0
 	T70Max_ROW	T70Max	=	0
 	T70Max_US	T70Max	=	0
