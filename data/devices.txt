@@ -4999,6 +4999,7 @@ Blackshark
 	Pad7_WiFi	=	BSM4	0
 	Pad_7_Pro_UE	=	=	0
 	Pad_Air7	=	BSM4	0
+	Pad_Lite	=	BSA3	0
 	SHARK KSR-A0	kaiser	~	0
 	SHARK PRS-A0	penrose	~	0
 	SHARK PRS-H0	penrose	~	0
@@ -28904,6 +28905,7 @@ Morep
 	Morep Mavic Plus	Mavic_Plus	M610	0
 	Morep Pocket	Morep_Pocket	M320	0
 	Morep_V7G	V7G	V7	0
+	Smart Kicka 6	Smart_Kicka_6	~	0
 	Smart V1	Smart_V1	M521	0
 	V6	=	=	0
 	V6_Lite	=	V6 Lite	0
@@ -30577,6 +30579,8 @@ NEOPAD
 	AD115_EEA	=	=	0
 NEOTAB
 	SP1068A	=	=	0
+NEO_VIBES
+	NEO_N6	=	NEO N6	0
 NESO
 	N810 i7	N810_i7_1	~	0
 NETGREEN
@@ -32661,6 +32665,7 @@ Oppo
 	Find X 兰博基尼	PAHM00	=	0
 	Find X10	OP659BL1	PMW110	0
 	Find X10	OP6659L1	CPH2911	0
+	Find X10	OP6659L1	OPG09	0
 	Find X10 E	OP65D7L1	PNA110	0
 	Find X10 Pro Max	OP659FL1	PMX110	0
 	Find X10 Pro Max	OP665DL1	CPH2913	0
@@ -33769,6 +33774,7 @@ PAX (CN)
 	PAYTABLETM8	=	M8	0
 	Pay Phone M50	PAYPHONEM50	M50	0
 	Pay Phone M50 EEA	PAYPHONEM50	M50	0
+	SK900	L161X	~	0
 PBS Kids
 	PBDV704DVDB	=	=	0
 	PBS700DVD	=	=	0
@@ -58590,9 +58596,14 @@ snowa
 solanamobile
 	Seeker	seeker	~	0
 spectramobile
+	SPECTRA  J7	SPECTRA_J7	SPECTRA J7	0
+	SPECTRA  J8	SPECTRA_J8	SPECTRA J8	0
 	SPECTRA GO	SPECTRA_GO	~	0
 	SPECTRA PLAY	SPECTRA_PLAY	~	0
 	SPECTRA_A2	=	SPECTRA A2	0
+	SPECTRA_A21	=	SPECTRA A2	0
+	SPECTRA_GO1	=	SPECTRA GO	0
+	SPECTRA_PLAY1	=	SPECTRA PLAY	0
 	Spectra J1	Spectra_J1	~	0
 	Spectra J1 PRO	Spectra_J1P	~	0
 	Spectra J2 Pro	Spectra_J2_Pro	=	0

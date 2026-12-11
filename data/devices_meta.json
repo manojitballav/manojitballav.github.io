@@ -1,84 +1,66 @@
 {
-  "lastUpdated": "2026-12-10",
-  "newDevicesCount": 13,
+  "lastUpdated": "2026-12-11",
+  "newDevicesCount": 10,
   "newDevices": [
     [
-      "Blu",
-      "C11",
-      "C0350",
-      "C11"
+      "Blackshark",
+      "Pad_Lite",
+      "Pad_Lite",
+      "BSA3"
     ],
     [
-      "Blu",
-      "M10L",
-      "M0230",
-      "M10L"
+      "Morep",
+      "Smart Kicka 6",
+      "Smart_Kicka_6",
+      "Smart Kicka 6"
     ],
     [
-      "Digit",
-      "Sonic_Pro_PK",
-      "Sonic_pro",
-      "Digit Sonic Pro"
+      "NEO_VIBES",
+      "NEO_N6",
+      "NEO_N6",
+      "NEO N6"
     ],
     [
-      "General_luxe",
-      "F17",
-      "F17",
-      "F17"
+      "Oppo",
+      "Find X10",
+      "OP6659L1",
+      "OPG09"
     ],
     [
-      "POCO",
-      "POCO C95 Pro",
-      "leedsa",
-      "2606FPC72L"
+      "PAX (CN)",
+      "SK900",
+      "L161X",
+      "SK900"
     ],
     [
-      "POCO",
-      "POCO C95 Pro",
-      "leedsa",
-      "2606FPC72Y"
+      "spectramobile",
+      "SPECTRA  J7",
+      "SPECTRA_J7",
+      "SPECTRA J7"
     ],
     [
-      "Redmi",
-      "REDMI 17",
-      "leedsa",
-      "2606FRN72L"
+      "spectramobile",
+      "SPECTRA  J8",
+      "SPECTRA_J8",
+      "SPECTRA J8"
     ],
     [
-      "Redmi",
-      "REDMI 17",
-      "leedsa",
-      "2606FRN72Y"
+      "spectramobile",
+      "SPECTRA_A21",
+      "SPECTRA_A21",
+      "SPECTRA A2"
     ],
     [
-      "Techview",
-      "Tech_Pad_A13",
-      "Tech_Pad_A13",
-      "Tech_Pad_A13"
+      "spectramobile",
+      "SPECTRA_GO1",
+      "SPECTRA_GO1",
+      "SPECTRA GO"
     ],
     [
-      "Teclast",
-      "T65_Y_EEA",
-      "T65_Y",
-      "T65_Y"
-    ],
-    [
-      "Teclast",
-      "T65_Y_ROW",
-      "T65_Y",
-      "T65_Y"
-    ],
-    [
-      "Teclast",
-      "T65_Y_RU",
-      "T65_Y",
-      "T65_Y"
-    ],
-    [
-      "Teclast",
-      "T65_Y_US",
-      "T65_Y",
-      "T65_Y"
+      "spectramobile",
+      "SPECTRA_PLAY1",
+      "SPECTRA_PLAY1",
+      "SPECTRA PLAY"
     ]
   ]
 }
