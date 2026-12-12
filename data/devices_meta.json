@@ -1,66 +1,42 @@
 {
-  "lastUpdated": "2026-12-11",
-  "newDevicesCount": 10,
+  "lastUpdated": "2026-12-12",
+  "newDevicesCount": 6,
   "newDevices": [
     [
-      "Blackshark",
-      "Pad_Lite",
-      "Pad_Lite",
-      "BSA3"
+      "Movitel",
+      "M9921",
+      "M9921",
+      "M9921"
     ],
     [
-      "Morep",
-      "Smart Kicka 6",
-      "Smart_Kicka_6",
-      "Smart Kicka 6"
+      "Movitel",
+      "M9922",
+      "M9922",
+      "M9922"
     ],
     [
-      "NEO_VIBES",
-      "NEO_N6",
-      "NEO_N6",
-      "NEO N6"
+      "OnePlus",
+      "OnePlus Turbo 7 Pro",
+      "OP68CFL1",
+      "PYP110"
     ],
     [
-      "Oppo",
-      "Find X10",
-      "OP6659L1",
-      "OPG09"
+      "Onfon",
+      "Onfon_Nova7_ plus",
+      "Onfon_Nova7_plus",
+      "Onfon Nova7 plus"
     ],
     [
-      "PAX (CN)",
-      "SK900",
-      "L161X",
-      "SK900"
+      "Ruio",
+      "Y5518",
+      "Y5518",
+      "Y5518"
     ],
     [
-      "spectramobile",
-      "SPECTRA  J7",
-      "SPECTRA_J7",
-      "SPECTRA J7"
-    ],
-    [
-      "spectramobile",
-      "SPECTRA  J8",
-      "SPECTRA_J8",
-      "SPECTRA J8"
-    ],
-    [
-      "spectramobile",
-      "SPECTRA_A21",
-      "SPECTRA_A21",
-      "SPECTRA A2"
-    ],
-    [
-      "spectramobile",
-      "SPECTRA_GO1",
-      "SPECTRA_GO1",
-      "SPECTRA GO"
-    ],
-    [
-      "spectramobile",
-      "SPECTRA_PLAY1",
-      "SPECTRA_PLAY1",
-      "SPECTRA PLAY"
+      "Vodacom",
+      "Smart_Kicka7_Plus",
+      "Smart_Kicka7_Plus",
+      "Smart Kicka 7 Plus"
     ]
   ]
 }

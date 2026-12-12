@@ -29919,6 +29919,8 @@ Movitel
 	M9116	=	=	0
 	M9117	=	=	0
 	M9118	=	=	0
+	M9921	=	=	0
+	M9922	=	=	0
 	Movitel_M9104	=	=	0
 Movix
 	Movix	MVX01	~	0
@@ -32199,6 +32201,7 @@ OnePlus
 	OnePlus Pad Lite	OP6194L1	OPD2480	1
 	OnePlus Pad Lite	OP6195L1	OPD2481	1
 	OnePlus Turbo 6	OP60F0L1	PLU110	0
+	OnePlus Turbo 7 Pro	OP68CFL1	PYP110	0
 	OnePlus Watch 2	OPWWE231	=	5
 	OnePlus Watch 2R	OPWWE234	=	5
 	OnePlus Watch 3	OPWWE251	=	5
@@ -32237,6 +32240,8 @@ OneScreen
 	OneScreen_Android_OPS_2	oversea_v	~	0
 	OneScreen_Core	=	Core	0
 	Wandr_W1	Wandr	OneScreen Wandr	0
+Onfon
+	Onfon_Nova7_ plus	Onfon_Nova7_plus	Onfon Nova7 plus	0
 Onix
 	AT101-1118	=	=	0
 Onkyo
@@ -38098,6 +38103,7 @@ Ruio
 	S6901	=	=	0
 	Smart One	ZIP_PLUS	RS2613	0
 	Smart One	ZIP_PLUS	~	0
+	Y5518	=	=	0
 	smart	Blitz	=	0
 Rumie
 	RT-1708	=	=	0
@@ -52469,6 +52475,7 @@ Vodacom
 	Kicka7	H6032_VDC	~	0
 	Neon_Ultra_2	=	Neon Ultra 2 TZ	0
 	Sechocha_Ultra_2	=	Sechocha Ultra 2	0
+	Smart_Kicka7_Plus	=	Smart Kicka 7 Plus	0
 Vodafone
 	785	Vodafone_785	Vodafone 785	0
 	895	VF-895N	=	0
