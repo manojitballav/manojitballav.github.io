@@ -1,42 +1,60 @@
 {
-  "lastUpdated": "2026-12-12",
-  "newDevicesCount": 6,
+  "lastUpdated": "2026-12-15",
+  "newDevicesCount": 9,
   "newDevices": [
     [
-      "Movitel",
-      "M9921",
-      "M9921",
-      "M9921"
+      "Hiking",
+      "A2",
+      "A2",
+      "A2"
     ],
     [
-      "Movitel",
-      "M9922",
-      "M9922",
-      "M9922"
+      "IRA (explore more)",
+      "IRA_T811M",
+      "IRA_T811M",
+      "IRA_T811M"
+    ],
+    [
+      "LOGIC",
+      "Logic L68C",
+      "Logic_L68C",
+      "Logic_L68C"
     ],
     [
       "OnePlus",
-      "OnePlus Turbo 7 Pro",
-      "OP68CFL1",
-      "PYP110"
+      "OnePlus Turbo 7",
+      "OP68C5",
+      "PYN110"
     ],
     [
-      "Onfon",
-      "Onfon_Nova7_ plus",
-      "Onfon_Nova7_plus",
-      "Onfon Nova7 plus"
+      "PEICHENG",
+      "CP20_PRO",
+      "CP20_PRO",
+      "CP20_PRO"
     ],
     [
-      "Ruio",
-      "Y5518",
-      "Y5518",
-      "Y5518"
+      "Pritom",
+      "M10_003US",
+      "M10_003US",
+      "M10"
     ],
     [
-      "Vodacom",
-      "Smart_Kicka7_Plus",
-      "Smart_Kicka7_Plus",
-      "Smart Kicka 7 Plus"
+      "Pritom",
+      "M10_C13_USA",
+      "M10_C13_USA",
+      "M10"
+    ],
+    [
+      "Veidoo",
+      "Veidoo_S40_Pro",
+      "Veidoo_S40_Pro",
+      "Veidoo_S40_Pro"
+    ],
+    [
+      "vivo",
+      "S70 旗舰版",
+      "PD2626",
+      "V2626A"
     ]
   ]
 }

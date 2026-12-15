@@ -15681,6 +15681,7 @@ Hihi
 	HIHI-50KH-TAB-01-EEA	=	HIHI-50KH-TAB-1	1
 Hiking
 	A19	=	=	0
+	A2	=	=	0
 	A20	=	=	0
 	A21	=	=	0
 	A22	=	=	0
@@ -19482,6 +19483,7 @@ IRA (explore more)
 	IRA_T803M	VPTB8A	Vision Plus Tab 8A	1
 	IRA_T808M	=	=	0
 	IRA_T808M_Wishtel	=	=	0
+	IRA_T811M	=	=	0
 	IRA_W801	=	=	0
 	T1015	=	IRA_T1015	0
 	T1015	=	=	0
@@ -24421,6 +24423,7 @@ LOGIC
 	LOGIC_L55V	=	=	0
 	LOGIC_T10MW	=	T10MW	0
 	Logic L67 PRO MAX	Logic_L67_PRO_MAX	~	0
+	Logic L68C	Logic_L68C	=	0
 	Logic L68M Plus	Logic_L68M_Plus	~	0
 	Logic_L-PAD_PRO	=	Logic L-PAD_PRO	0
 	NEO_X1_PRO	=	=	0
@@ -32201,6 +32204,7 @@ OnePlus
 	OnePlus Pad Lite	OP6194L1	OPD2480	1
 	OnePlus Pad Lite	OP6195L1	OPD2481	1
 	OnePlus Turbo 6	OP60F0L1	PLU110	0
+	OnePlus Turbo 7	OP68C5	PYN110	0
 	OnePlus Turbo 7 Pro	OP68CFL1	PYP110	0
 	OnePlus Watch 2	OPWWE231	=	5
 	OnePlus Watch 2R	OPWWE234	=	5
@@ -33899,6 +33903,7 @@ PEICHENG
 	CP20TGOLD_EEA	CP20TGOLD	CP20_GOLD	0
 	CP20UA	=	CP20	0
 	CP20UR	=	CP20_PRO	0
+	CP20_PRO	=	=	0
 	CP31-4T	=	=	0
 	CP31M	=	=	0
 	CP31T	=	CP31M	0
@@ -36111,6 +36116,7 @@ Pritom
 	M10-EEA	=	=	0
 	M10_001EEA	=	M10	0
 	M10_001US	=	M10	0
+	M10_003US	=	M10	0
 	M10_A01_EEA	=	M10	0
 	M10_A02_EEA	=	TAB 10 MAX	1
 	M10_A02_Kids_USA	=	M10	0
@@ -36178,6 +36184,7 @@ Pritom
 	M10_C12_USA	=	M10	0
 	M10_C13	=	M10	0
 	M10_C13	=	=	0
+	M10_C13_USA	=	M10	0
 	M10_Lite	=	=	0
 	M10_Max	=	=	0
 	M10_Max_EEA	=	=	0
@@ -51124,6 +51131,7 @@ Veidoo
 	Veidoo_S10_Pro	=	=	0
 	Veidoo_S20_Pro	=	=	0
 	Veidoo_S30	=	Veidoo S30	0
+	Veidoo_S40_Pro	=	=	0
 Veira
 	Smart TV	alimos	AI PONT	2
 	Smart TV	dangni	AI PONT	2
@@ -58736,6 +58744,7 @@ vivo
 	S60	PD2571	V2571A	0
 	S60 元气版	PD2572	V2572A	0
 	S60t	PD2620	V2620A	0
+	S70 旗舰版	PD2626	V2626A	0
 	T4 Pro	V2511	V2510	0
 	T4 Ultra	V2504	=	0
 	T5	V2543	V2583	0
