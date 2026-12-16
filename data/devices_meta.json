@@ -1,96 +1,60 @@
 {
   "lastUpdated": "2026-12-16",
-  "newDevicesCount": 15,
+  "newDevicesCount": 9,
   "newDevices": [
     [
-      "Easymer",
-      "X6TPro_US",
-      "X6TPro",
-      "X6TPro"
+      "Hosan",
+      "A67V",
+      "A67V",
+      "A67V"
     ],
     [
-      "HUIHUANG",
-      "TabT10",
-      "TabT10",
-      "TabT10"
+      "Ruio",
+      "Smart One",
+      "ZIP_PLUS",
+      "Zip Plus"
     ],
     [
-      "Huion",
-      "Huion_Note_E_EEA",
-      "Huion_Note_E",
-      "X50"
-    ],
-    [
-      "Huion",
-      "Huion_Note_E_ROW",
-      "Huion_Note_E",
-      "X50"
-    ],
-    [
-      "SVITOO",
-      "P10R_ROW",
-      "P10_R",
-      "P10_R"
+      "Technopc",
+      "Elite_130E",
+      "Elite_130E",
+      "Elite 130E"
     ],
     [
       "Teclast",
-      "ArtPad_Y_EEA",
-      "ArtPad_Y",
-      "ArtPad_Y_EEA"
+      "P50T_YC_ROW",
+      "P50T_YC",
+      "P50T"
     ],
     [
-      "Teclast",
-      "ArtPad_Y_ROW",
-      "ArtPad_Y",
-      "ArtPad_Y_ROW"
+      "Trend Mobile",
+      "Trend_Lite_08",
+      "Trend_Lite_08",
+      "Trend Lite 08"
     ],
     [
-      "Teclast",
-      "ArtPad_Y_RUS",
-      "ArtPad_Y",
-      "ArtPad_Y_RUS"
+      "Trend Mobile",
+      "Trend_Lite_08_s",
+      "Trend_Lite_08_s",
+      "Trend Lite 08 s"
     ],
     [
-      "Teclast",
-      "ArtPad_Y_US",
-      "ArtPad_Y",
-      "ArtPad_Y_US"
+      "Veidoo",
+      "Veidoo_S50_Pro",
+      "Veidoo_S50_Pro",
+      "Veidoo_S50_Pro"
     ],
     [
-      "Trimble Navigation",
-      "T70",
-      "thorpe",
-      "T70"
+      "Vocal",
+      "Vocal V0 Core",
+      "V0CoreN",
+      "VOCAL V0CoreN"
     ],
     [
-      "YISHENGTC",
-      "EMEETING_EDU_V3",
-      "EMEETING_EDU_V3",
-      "EMEETING_EDU_V3"
-    ],
-    [
-      "Zebra",
-      "ET401",
-      "ET401PL",
-      "ET401PL"
-    ],
-    [
-      "Zebra",
-      "ET401",
-      "ET401PW",
-      "ET401PW"
-    ],
-    [
-      "celexon",
-      "CELEXON_INTERACTIVE_DISPLAY",
-      "Pamir",
-      "Pamir"
-    ],
-    [
-      "prowise",
-      "ProwiseUltra",
-      "Prowise",
-      "Prowise"
+      "vivo",
+      "S70",
+      "PD2637",
+      "V2637A"
     ]
   ]
 }

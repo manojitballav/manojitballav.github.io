@@ -17093,6 +17093,7 @@ HorusVision
 	FieldHub1_0_ROW	FieldHub1_0	=	0
 Hosan
 	A67U	=	=	0
+	A67V	=	=	0
 	L62	=	=	0
 	L67	4G_Smart_Phone	~	0
 	L67W	=	=	0
@@ -38114,6 +38115,7 @@ Ruio
 	S6901	=	=	0
 	Smart One	ZIP_PLUS	RS2613	0
 	Smart One	ZIP_PLUS	~	0
+	Smart One	ZIP_PLUS	Zip Plus	0
 	Y5518	=	=	0
 	smart	Blitz	=	0
 Rumie
@@ -48107,6 +48109,7 @@ Technocrat
 	SC777	=	=	0
 	SC777-F	=	=	0
 Technopc
+	Elite_130E	=	Elite 130E	0
 	QUANTUM_ZIRCON_11Q801_TR	QUANTUM_ZIRCON_11Q801	QUANTUM ZIRCON 11Q801	0
 	TM-T10SA	=	=	0
 	TM-T10SA-V2	=	=	0
@@ -48352,6 +48355,7 @@ Teclast
 	P50T_BC_ROW	=	P50T	0
 	P50T_E_ROW	P50T_E	~	0
 	P50T_YC_EEA	P50T_YC	=	0
+	P50T_YC_ROW	P50T_YC	P50T	0
 	P50T_YC_ROW	P50T_YC	=	0
 	P50T_YC_US	P50T_YC	=	0
 	P50T_Y_EEA	P50T_Y	P50T	0
@@ -49633,6 +49637,8 @@ Trend Mobile
 	Prime_100	=	Prime 100	0
 	T5	=	=	0
 	TREND_T4	=	=	0
+	Trend_Lite_08	=	Trend Lite 08	0
+	Trend_Lite_08_s	=	Trend Lite 08 s	0
 Trend Solar
 	TS-X	TRENDPHONE2_0	~	0
 Trevi
@@ -51142,6 +51148,7 @@ Veidoo
 	Veidoo_S20_Pro	=	=	0
 	Veidoo_S30	=	Veidoo S30	0
 	Veidoo_S40_Pro	=	=	0
+	Veidoo_S50_Pro	=	=	0
 Veira
 	Smart TV	alimos	AI PONT	2
 	Smart TV	dangni	AI PONT	2
@@ -52485,6 +52492,7 @@ Vocal
 	V01	=	VOCAL V01	0
 	V0Core	=	VOCAL V0Core	0
 	V11	=	VOCAL V11	0
+	Vocal V0 Core	V0CoreN	VOCAL V0CoreN	0
 	Vocal V1 Core	V1_Core	~	0
 	Vocal V2 Pro	V2_Pro	~	0
 	v0	=	VOCAL V0	0
@@ -58760,6 +58768,7 @@ vivo
 	S60	PD2571	V2571A	0
 	S60 元气版	PD2572	V2572A	0
 	S60t	PD2620	V2620A	0
+	S70	PD2637	V2637A	0
 	S70 旗舰版	PD2626	V2626A	0
 	T4 Pro	V2511	V2510	0
 	T4 Ultra	V2504	=	0
