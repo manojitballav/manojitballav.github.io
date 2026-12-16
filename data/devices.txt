@@ -10970,6 +10970,7 @@ Easymer
 	X6	=	=	0
 	X6Pro	=	=	0
 	X6Pro_EEA	X6Pro	=	0
+	X6TPro_US	X6TPro	=	0
 	X6_EEA	X6	=	0
 Echo Mobiles
 	ECHO_HOLI	HOLI	~	0
@@ -15183,6 +15184,7 @@ HUIHUANG
 	S90Pro_US	S90Pro	=	0
 	T3L2	=	=	0
 	T3L2_EEA	T3L2	=	0
+	TabT10	=	=	0
 	TabT10_EEA	TabT10	=	0
 	X10S	=	=	0
 	X10S	=	X11	0
@@ -18834,6 +18836,8 @@ Hublot
 	Big Bang e Gen 3	turbot	BIG BANG e Gen 3	5
 	Hublot Big Bang e	halibut	Big Bang e	5
 Huion
+	Huion_Note_E_EEA	Huion_Note_E	X50	0
+	Huion_Note_E_ROW	Huion_Note_E	X50	0
 	Huion_Note_E_US	Huion_Note_E	X50	0
 	KT1101	=	Kamvas Slate 11	1
 	KT1101_EEA	KT1101	Kamvas Slate 11	1
@@ -38975,6 +38979,7 @@ SVITOO
 	P108_T	=	=	0
 	P108_T_EEA	P108_T	=	0
 	P10R_EEA	P10_R	=	0
+	P10R_ROW	P10_R	=	0
 	P10_A	=	=	0
 	P10_A1	=	=	0
 	P10_A1_EEA	P10_A1	=	0
@@ -48176,6 +48181,10 @@ Teclast
 	ArtPadPro_EEA	=	=	0
 	ArtPadPro_ROW	=	=	0
 	ArtPad_ROW	ArtPad	~	0
+	ArtPad_Y_EEA	ArtPad_Y	~	0
+	ArtPad_Y_ROW	ArtPad_Y	~	0
+	ArtPad_Y_RUS	ArtPad_Y	~	0
+	ArtPad_Y_US	ArtPad_Y	~	0
 	M20_4G	=	=	0
 	M30_Pro_ROW	=	=	0
 	M40 Pro	M40_Pro_2022_EEA	~	0
@@ -49662,6 +49671,7 @@ Trimble Navigation
 	Nomad 5	pdog	~	0
 	PeopleNet ConnectedTablet	MS5	=	0
 	Ranger 5	bcat	RGR5	0
+	T70	thorpe	~	0
 	TD-520	td520	TD520	0
 	TDC100_WiFi	EE773X_WiFi	MobileMapper50_WiFi	0
 	TDC100_WiFi	EE773X_WiFi	~	0
@@ -54371,6 +54381,7 @@ YINOCHE
 YISHENGTC
 	EMEETING_3576	=	=	0
 	EMEETING_3588	=	=	0
+	EMEETING_EDU_V3	=	=	0
 	OPS_3576	=	=	0
 YOBANSE
 	T88	=	=	0
@@ -56606,6 +56617,8 @@ Zebra
 	ET401	ET401L1	~	0
 	ET401	ET401LV0	~	0
 	ET401	ET401LV1	~	0
+	ET401	ET401PL	=	0
+	ET401	ET401PW	=	0
 	ET401	ET401W0	~	0
 	ET401	ET401W1	~	0
 	ET401	ET401WV0	~	0
@@ -57149,6 +57162,8 @@ carp(IN)
 	carp 4K Android TV	kenton	~	2
 carrozzeria
 	SDA-700TAB	SDA_700TAB	~	0
+celexon
+	CELEXON_INTERACTIVE_DISPLAY	Pamir	=	0
 changing
 	F10S	=	=	0
 chocoZAP
@@ -58157,6 +58172,7 @@ prowise
 	Prowise Touchscreen Ten	ifpd	prowise	0
 	Prowise Touchscreen Ultra	ifpd	prowise	0
 	ProwiseTouchscreenTen	Prowise	=	0
+	ProwiseUltra	Prowise	=	0
 	Prowise_TSxG4	Mercury	LGA311D2	0
 	Prowise_TSxG4	Mercury	TSxG4	0
 qunyiCO

@@ -1,60 +1,96 @@
 {
-  "lastUpdated": "2026-12-15",
-  "newDevicesCount": 9,
+  "lastUpdated": "2026-12-16",
+  "newDevicesCount": 15,
   "newDevices": [
     [
-      "Hiking",
-      "A2",
-      "A2",
-      "A2"
+      "Easymer",
+      "X6TPro_US",
+      "X6TPro",
+      "X6TPro"
     ],
     [
-      "IRA (explore more)",
-      "IRA_T811M",
-      "IRA_T811M",
-      "IRA_T811M"
+      "HUIHUANG",
+      "TabT10",
+      "TabT10",
+      "TabT10"
     ],
     [
-      "LOGIC",
-      "Logic L68C",
-      "Logic_L68C",
-      "Logic_L68C"
+      "Huion",
+      "Huion_Note_E_EEA",
+      "Huion_Note_E",
+      "X50"
     ],
     [
-      "OnePlus",
-      "OnePlus Turbo 7",
-      "OP68C5",
-      "PYN110"
+      "Huion",
+      "Huion_Note_E_ROW",
+      "Huion_Note_E",
+      "X50"
     ],
     [
-      "PEICHENG",
-      "CP20_PRO",
-      "CP20_PRO",
-      "CP20_PRO"
+      "SVITOO",
+      "P10R_ROW",
+      "P10_R",
+      "P10_R"
     ],
     [
-      "Pritom",
-      "M10_003US",
-      "M10_003US",
-      "M10"
+      "Teclast",
+      "ArtPad_Y_EEA",
+      "ArtPad_Y",
+      "ArtPad_Y_EEA"
     ],
     [
-      "Pritom",
-      "M10_C13_USA",
-      "M10_C13_USA",
-      "M10"
+      "Teclast",
+      "ArtPad_Y_ROW",
+      "ArtPad_Y",
+      "ArtPad_Y_ROW"
     ],
     [
-      "Veidoo",
-      "Veidoo_S40_Pro",
-      "Veidoo_S40_Pro",
-      "Veidoo_S40_Pro"
+      "Teclast",
+      "ArtPad_Y_RUS",
+      "ArtPad_Y",
+      "ArtPad_Y_RUS"
     ],
     [
-      "vivo",
-      "S70 旗舰版",
-      "PD2626",
-      "V2626A"
+      "Teclast",
+      "ArtPad_Y_US",
+      "ArtPad_Y",
+      "ArtPad_Y_US"
+    ],
+    [
+      "Trimble Navigation",
+      "T70",
+      "thorpe",
+      "T70"
+    ],
+    [
+      "YISHENGTC",
+      "EMEETING_EDU_V3",
+      "EMEETING_EDU_V3",
+      "EMEETING_EDU_V3"
+    ],
+    [
+      "Zebra",
+      "ET401",
+      "ET401PL",
+      "ET401PL"
+    ],
+    [
+      "Zebra",
+      "ET401",
+      "ET401PW",
+      "ET401PW"
+    ],
+    [
+      "celexon",
+      "CELEXON_INTERACTIVE_DISPLAY",
+      "Pamir",
+      "Pamir"
+    ],
+    [
+      "prowise",
+      "ProwiseUltra",
+      "Prowise",
+      "Prowise"
     ]
   ]
 }
