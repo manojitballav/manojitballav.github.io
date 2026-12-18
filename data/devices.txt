@@ -3478,6 +3478,7 @@ Atria Convergence Technologies
 Attila
 	Magic_1	=	=	0
 	S25	=	=	0
+	SN512A_RC	SN512A	=	0
 	WTATTRW2	=	=	0
 Auchan
 	AUCHAN	Q7T9INK	=	0
@@ -9583,6 +9584,7 @@ Digit
 	Sonic_One	=	Sonic One	0
 	Sonic_Pro	Sonic_pro	Digit Sonic Pro	0
 	Sonic_Pro_PK	Sonic_pro	Digit Sonic Pro	0
+	Sonic_Pro_TR	Sonic_Lite_S	Digit Sonic Pro	0
 	Tab2	=	=	0
 	Titan_5G	=	Titan 5G	0
 DigitEdge
@@ -10970,6 +10972,7 @@ Easymer
 	X6	=	=	0
 	X6Pro	=	=	0
 	X6Pro_EEA	X6Pro	=	0
+	X6TPro_E	X6TPro	=	0
 	X6TPro_US	X6TPro	=	0
 	X6_EEA	X6	=	0
 Echo Mobiles
@@ -15186,6 +15189,7 @@ HUIHUANG
 	T3L2_EEA	T3L2	=	0
 	TabT10	=	=	0
 	TabT10_EEA	TabT10	=	0
+	TabT10_US	TabT10	=	0
 	X10S	=	=	0
 	X10S	=	X11	0
 	X11_US	X11	=	0
@@ -38994,6 +38998,7 @@ SVITOO
 	P10_D_EEA	P10_D	=	0
 	P10_D_ROW	P10_D	=	0
 	P10_D_US	P10_D	=	0
+	P10_F_EEA	P10_F	=	0
 	P10_T1	=	P10_T	0
 	P10_T1_EEA	P10_T1	P10_T	0
 	P10_T1_US	P10_T1	P10_T	0
@@ -47973,6 +47978,7 @@ TVPLUS
 	TV PLUS 4K BOX	DV6069Y_TVPLUS	~	2
 	TVPLUS	HP4CD-TVplus	HP5432	0
 	TVPLUS BOX	HP44H	~	0
+	ZT5232	TC_B866V6N2	~	0
 TVS-E
 	HS65-5G	tvse_hs65_5g	TVSE-HS65-5G	0
 TVT VIET NAM
@@ -49637,6 +49643,7 @@ Trend Mobile
 	Prime_100	=	Prime 100	0
 	T5	=	=	0
 	TREND_T4	=	=	0
+	Trend Prime 200	Trend_Prime_200	~	0
 	Trend_Lite_08	=	Trend Lite 08	0
 	Trend_Lite_08_s	=	Trend Lite 08 s	0
 Trend Solar
@@ -51149,6 +51156,7 @@ Veidoo
 	Veidoo_S30	=	Veidoo S30	0
 	Veidoo_S40_Pro	=	=	0
 	Veidoo_S50_Pro	=	=	0
+	Veidoo_S60_Pro	=	=	0
 Veira
 	Smart TV	alimos	AI PONT	2
 	Smart TV	dangni	AI PONT	2
@@ -54341,6 +54349,7 @@ Xtratech
 	South America,Ecuador	patrick	XTRATECH Android TV	2
 	X10MT16	=	=	0
 	X10MT87	=	=	0
+	X11MK16	=	=	0
 	X739Q	bnd8163_tb_n	~	0
 	X8MT16	=	=	0
 	X8MT87	=	=	0

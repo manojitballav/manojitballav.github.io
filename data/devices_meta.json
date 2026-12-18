@@ -1,60 +1,60 @@
 {
-  "lastUpdated": "2026-12-16",
+  "lastUpdated": "2026-12-18",
   "newDevicesCount": 9,
   "newDevices": [
     [
-      "Hosan",
-      "A67V",
-      "A67V",
-      "A67V"
+      "Attila",
+      "SN512A_RC",
+      "SN512A",
+      "SN512A"
     ],
     [
-      "Ruio",
-      "Smart One",
-      "ZIP_PLUS",
-      "Zip Plus"
+      "Digit",
+      "Sonic_Pro_TR",
+      "Sonic_Lite_S",
+      "Digit Sonic Pro"
     ],
     [
-      "Technopc",
-      "Elite_130E",
-      "Elite_130E",
-      "Elite 130E"
+      "Easymer",
+      "X6TPro_E",
+      "X6TPro",
+      "X6TPro"
     ],
     [
-      "Teclast",
-      "P50T_YC_ROW",
-      "P50T_YC",
-      "P50T"
+      "HUIHUANG",
+      "TabT10_US",
+      "TabT10",
+      "TabT10"
+    ],
+    [
+      "SVITOO",
+      "P10_F_EEA",
+      "P10_F",
+      "P10_F"
+    ],
+    [
+      "TVPLUS",
+      "ZT5232",
+      "TC_B866V6N2",
+      "ZT5232"
     ],
     [
       "Trend Mobile",
-      "Trend_Lite_08",
-      "Trend_Lite_08",
-      "Trend Lite 08"
-    ],
-    [
-      "Trend Mobile",
-      "Trend_Lite_08_s",
-      "Trend_Lite_08_s",
-      "Trend Lite 08 s"
+      "Trend Prime 200",
+      "Trend_Prime_200",
+      "Trend Prime 200"
     ],
     [
       "Veidoo",
-      "Veidoo_S50_Pro",
-      "Veidoo_S50_Pro",
-      "Veidoo_S50_Pro"
+      "Veidoo_S60_Pro",
+      "Veidoo_S60_Pro",
+      "Veidoo_S60_Pro"
     ],
     [
-      "Vocal",
-      "Vocal V0 Core",
-      "V0CoreN",
-      "VOCAL V0CoreN"
-    ],
-    [
-      "vivo",
-      "S70",
-      "PD2637",
-      "V2637A"
+      "Xtratech",
+      "X11MK16",
+      "X11MK16",
+      "X11MK16"
     ]
   ]
 }
