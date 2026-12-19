@@ -422,6 +422,7 @@ ANTEMPER
 	D106_EEA	=	=	0
 	D136_EEA	=	=	0
 ANTIOXID
+	M162-EEA	=	=	0
 	M903-EEA	=	=	0
 ANXONIT
 	AnPad_U2	=	=	0
@@ -1744,6 +1745,7 @@ Alcor
 	Alcor	Zest_Q708I	=	0
 	Comet_O118LR	=	=	0
 Aldo Mobile
+	AI_789	=	=	0
 	S12	=	=	0
 	T10S	=	=	0
 	T7Q-4G	=	=	0
@@ -10973,6 +10975,7 @@ Easymer
 	X6Pro	=	=	0
 	X6Pro_EEA	X6Pro	=	0
 	X6TPro_E	X6TPro	=	0
+	X6TPro_G	X6TPro	=	0
 	X6TPro_US	X6TPro	=	0
 	X6_EEA	X6	=	0
 Echo Mobiles
@@ -19476,6 +19479,7 @@ IQU_GROUP
 	SMARTEasy_Q60	=	=	0
 IRA (explore more)
 	IRA explore more	IRA_BHARATAB_1021	=	0
+	IRA-T1021	=	IRA T1021	0
 	IRA801	=	=	0
 	IRABIO	=	=	0
 	IRADUO_PRO	IRA_DUO_PRO	=	0
@@ -19535,10 +19539,12 @@ IRIS_OHYAMA
 	TM083	=	TM083M4	0
 	TM08E2W74	=	=	0
 	TM08F6W74	=	=	0
+	TM08G1Q74	=	=	0
 	TM101	Odin	~	0
 	TM101	Odin2	~	0
 	TM102	=	TM102M4	0
 	TM103	=	TM103M4	0
+	TM10G1Q74	=	=	0
 	TM11F6W74	=	=	0
 	TM11F7W74	=	=	0
 	TM12E2W74	=	=	0
@@ -36125,6 +36131,7 @@ Pritom
 	M10-EEA	=	=	0
 	M10_001EEA	=	M10	0
 	M10_001US	=	M10	0
+	M10_003EEA	=	M10	0
 	M10_003US	=	M10	0
 	M10_A01_EEA	=	M10	0
 	M10_A02_EEA	=	TAB 10 MAX	1
@@ -38115,6 +38122,7 @@ Ruio
 	S6605	S6712	~	0
 	S6705	=	=	0
 	S6709M	=	=	0
+	S6711R	=	=	0
 	S6712	=	=	0
 	S6901	=	=	0
 	Smart One	ZIP_PLUS	RS2613	0
@@ -58751,6 +58759,7 @@ verifone
 	IX90_CQA1103_EEA	=	=	0
 	VG1	VG100	=	0
 	vg102	VG102	=	0
+	vg102_us	VG102	=	0
 videocon
 	Delite 11	V503630	=	0
 	Krypton 22+	V505024	=	0
