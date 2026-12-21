@@ -1,60 +1,48 @@
 {
-  "lastUpdated": "2026-12-19",
-  "newDevicesCount": 9,
+  "lastUpdated": "2026-12-21",
+  "newDevicesCount": 7,
   "newDevices": [
     [
-      "ANTIOXID",
-      "M162-EEA",
-      "M162-EEA",
-      "M162-EEA"
-    ],
-    [
-      "Aldo Mobile",
-      "AI_789",
-      "AI_789",
-      "AI_789"
+      "Compaq",
+      "QTAB_PLUS_LTEb",
+      "QTAB_PLUS_LTEb",
+      "QTAB_PLUS_LTEb"
     ],
     [
       "Easymer",
-      "X6TPro_G",
-      "X6TPro",
-      "X6TPro"
+      "X6T_E",
+      "X6T",
+      "X6T"
     ],
     [
-      "IRA (explore more)",
-      "IRA-T1021",
-      "IRA-T1021",
-      "IRA T1021"
+      "Easymer",
+      "X6T_G",
+      "X6T",
+      "X6T"
     ],
     [
-      "IRIS_OHYAMA",
-      "TM08G1Q74",
-      "TM08G1Q74",
-      "TM08G1Q74"
+      "Oppo",
+      "Reno17 F 5G",
+      "OP66D1L1",
+      "CPH3013"
     ],
     [
-      "IRIS_OHYAMA",
-      "TM10G1Q74",
-      "TM10G1Q74",
-      "TM10G1Q74"
+      "Oppo",
+      "Reno17c 5G",
+      "OP66D1L1",
+      "CPH3013"
     ],
     [
-      "Pritom",
-      "M10_003EEA",
-      "M10_003EEA",
-      "M10"
+      "SVITOO",
+      "P10_F_ROW",
+      "P10_F",
+      "P10_F"
     ],
     [
-      "Ruio",
-      "S6711R",
-      "S6711R",
-      "S6711R"
-    ],
-    [
-      "verifone",
-      "vg102_us",
-      "VG102",
-      "VG102"
+      "VELVDIVA",
+      "M908-EEA",
+      "M908-EEA",
+      "M908-EEA"
     ]
   ]
 }
