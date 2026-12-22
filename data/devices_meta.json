@@ -1,48 +1,96 @@
 {
-  "lastUpdated": "2026-12-21",
-  "newDevicesCount": 7,
+  "lastUpdated": "2026-12-22",
+  "newDevicesCount": 15,
   "newDevices": [
     [
+      "BMAX",
+      "I9_Plus_WiFi_EU",
+      "I9_Plus_WiFi",
+      "I9_Plus_WiFi"
+    ],
+    [
+      "CEPTER",
+      "CTABEVO146128",
+      "CTABEVO146128",
+      "CTABEVO146128"
+    ],
+    [
       "Compaq",
-      "QTAB_PLUS_LTEb",
-      "QTAB_PLUS_LTEb",
-      "QTAB_PLUS_LTEb"
+      "Qtab_87b",
+      "Qtab_87b",
+      "Qtab_87b"
     ],
     [
       "Easymer",
-      "X6T_E",
+      "X6T_US",
       "X6T",
       "X6T"
     ],
     [
-      "Easymer",
-      "X6T_G",
-      "X6T",
-      "X6T"
+      "Horion",
+      "Horion_M8AUltra",
+      "M8AUltra",
+      "M8AUltra"
+    ],
+    [
+      "LENIX",
+      "LENIX 100",
+      "LENIX_Standard",
+      "GH6121"
+    ],
+    [
+      "Majestic",
+      "TAB_724",
+      "TAB_724",
+      "TAB_724"
+    ],
+    [
+      "Nordic",
+      "Funpad_10_W",
+      "Funpad_10_W",
+      "Funpad_10_W"
+    ],
+    [
+      "ORCATAB",
+      "ORCATAB_WT1",
+      "ORCATAB_WT1",
+      "WT1"
     ],
     [
       "Oppo",
-      "Reno17 F 5G",
-      "OP66D1L1",
-      "CPH3013"
+      "Reno17 5G",
+      "OP6681L1",
+      "CPH2975"
     ],
     [
-      "Oppo",
-      "Reno17c 5G",
-      "OP66D1L1",
-      "CPH3013"
+      "PEICHENG",
+      "CP20A_PRO",
+      "CP20A_PRO",
+      "CP20A_PRO"
     ],
     [
       "SVITOO",
-      "P10_F_ROW",
+      "P10_F_USA",
       "P10_F",
       "P10_F"
     ],
     [
-      "VELVDIVA",
-      "M908-EEA",
-      "M908-EEA",
-      "M908-EEA"
+      "Vialis",
+      "B866V2FIX",
+      "B866V6N1_Vialis",
+      "N9700"
+    ],
+    [
+      "Zinwa",
+      "Q28_EEA",
+      "Q28",
+      "Q28"
+    ],
+    [
+      "realme",
+      "RMX5399",
+      "RE67EF",
+      "RMX5399"
     ]
   ]
 }

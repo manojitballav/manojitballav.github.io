@@ -4022,6 +4022,7 @@ BMAX
 	I9_Plus_WLAN	=	I9_Plus	0
 	I9_Plus_WLAN_EEA	=	I9_Plus	0
 	I9_Plus_WiFi	=	=	0
+	I9_Plus_WiFi_EU	I9_Plus_WiFi	=	0
 	I9_Plus_WireFree	=	=	0
 	I9_Plus_WireFree_US	=	I9_Plus_WireFree	0
 	I9_Plus_Wlanonly	=	I9_Plus	0
@@ -6266,6 +6267,7 @@ CEPTER
 	CGWT16207P	=	CTITANULTRAX	0
 	CTABERA101	=	=	0
 	CTABERAV2	=	=	0
+	CTABEVO146128	=	=	0
 	CTABEVOP12	=	=	0
 	CTABEVOS14	=	=	0
 	CTABLOTUS11KB	=	=	0
@@ -7644,6 +7646,7 @@ Compaq
 	Qtab 10.1 with keyboard	Qtab10	~	0
 	Qtab10Plus	=	=	0
 	Qtab11	=	=	0
+	Qtab_87b	=	=	0
 	Qtab_Ultra	=	Qtab Ultra	0
 	South Africa	sepolia	COMPAQ GOOGLE TV	2
 	Venezuela	marina	COMPAQ SMART 4K TV	2
@@ -10980,6 +10983,7 @@ Easymer
 	X6TPro_US	X6TPro	=	0
 	X6T_E	X6T	=	0
 	X6T_G	X6T	=	0
+	X6T_US	X6T	=	0
 	X6_EEA	X6	=	0
 Echo Mobiles
 	ECHO_HOLI	HOLI	~	0
@@ -17094,6 +17098,7 @@ Horion
 	HORION	elliniko	4K SMART TV	2
 	HORION	jagalchi	2K SMART TV	2
 	Horion_K8M8A	K8M8A	=	0
+	Horion_M8AUltra	M8AUltra	=	0
 	IFPD	65W72B	W72B	0
 	K7A	=	=	0
 	M6APro	=	=	0
@@ -22960,6 +22965,7 @@ LEGEND
 	NEBULAE	=	=	0
 	X701	LEGEND_X701	~	0
 LENIX
+	LENIX 100	LENIX_Standard	GH6121	0
 	LENIX MAX	LENIX_MAX	H67A2	0
 	LENIX Pro	LENIX_100_Pro	H67M1	0
 	LENIX Pro	LENIX_Pro	~	0
@@ -27176,6 +27182,7 @@ Majestic
 	TAB-746	=	=	1
 	TAB_711_4G	=	TAB 711 4G	1
 	TAB_720_PLUS	=	TAB 720 PLUS	1
+	TAB_724	=	=	0
 	TAB_811_4G	=	=	0
 	TAB_812_4G	=	=	0
 	TAB_814	=	=	0
@@ -31446,6 +31453,7 @@ Nordalp
 	X6 Pro	raptor	~	0
 Nordic
 	Funpad-10	=	=	0
+	Funpad_10_W	=	=	0
 NorthTech
 	NT-P70	=	=	0
 	NT-S10	=	=	0
@@ -31799,6 +31807,7 @@ ORCA
 	ORCA 2K Android TV	lasalle	~	2
 	ORCA 4K Android TV	kenton	~	2
 ORCATAB
+	ORCATAB_WT1	=	WT1	0
 	ORCATAB_WT1_WT1Pro	=	ORCATAB WT1_WT1 Pro	0
 	ORCATAB_WT1_WT1Pro	=	=	0
 	ORCATAB_WT3_Pro	=	WT3 Pro	0
@@ -33100,6 +33109,7 @@ Oppo
 	Reno16 Pro 5G	OP62FDL1	CPH2863	0
 	Reno16c 5G	OP62F3L1	CPH2859	0
 	Reno17	OP65AFL1	PYK110	0
+	Reno17 5G	OP6681L1	CPH2975	0
 	Reno17 F 5G	OP66D1L1	CPH3013	0
 	Reno17 Pro	OP669FL1	PND110	0
 	Reno17c 5G	OP66D1L1	CPH3013	0
@@ -33918,6 +33928,7 @@ PEICHENG
 	CP10SPro	=	CP10_Pro	0
 	CP10S_Pro	=	=	0
 	CP10_ProK	=	CP10_Pro	0
+	CP20A_PRO	=	=	0
 	CP20SA	=	CP20	0
 	CP20TGOLD	=	CP20_GOLD	0
 	CP20TGOLD_EEA	CP20TGOLD	CP20_GOLD	0
@@ -39013,6 +39024,7 @@ SVITOO
 	P10_D_US	P10_D	=	0
 	P10_F_EEA	P10_F	=	0
 	P10_F_ROW	P10_F	=	0
+	P10_F_USA	P10_F	=	0
 	P10_T1	=	P10_T	0
 	P10_T1_EEA	P10_T1	P10_T	0
 	P10_T1_US	P10_T1	P10_T	0
@@ -51560,6 +51572,8 @@ ViMASS
 	VPhone_22	=	VPhone 22	0
 ViMa-Tek
 	VM20	=	=	0
+Vialis
+	B866V2FIX	B866V6N1_Vialis	N9700	0
 Victurio
 	VI106	=	=	0
 	VI108	=	=	0
@@ -56853,6 +56867,8 @@ Zinox
 	Zinox_Zirra_Pro_Tablet	Zinox_Zirra_Pro	=	0
 	Zpad-X8	=	=	0
 	Zpad-X8-PRO	=	=	0
+Zinwa
+	Q28_EEA	Q28	=	0
 Ziox
 	Astra Blaze	Astra_Blaze	~	0
 	Astra Curve 4G	Astra_Curve_4G	~	0
@@ -58307,6 +58323,7 @@ realme
 	RMX5366	RE6488	~	0
 	RMX5377	RE648B	~	0
 	RMX5388	RE60BA	~	0
+	RMX5399	RE67EF	~	0
 	RMX5555	RE6441L1	~	0
 	Smart TV	dangni	AI PONT	2
 	Smart TV	mateo	2K PA Smart TV	2
@@ -58395,12 +58412,10 @@ realme
 	realme 9i	RED8C1L1	RMX3492	0
 	realme 9i	RED8C1L1	RMX3493	0
 	realme 9i 5G	RE588DL1	RMX3612	0
-	realme C01	RE67EF	RMX5399	0
 	realme C100	RE646B	RMX5353	0
 	realme C100 5G	RE6478L1	RMX5258	0
 	realme C100d	RE6802	RMX5363	0
 	realme C100i	RE648B	RMX5377	0
-	realme C100i	RE67EF	RMX5399	0
 	realme C100x	RE6488	RMX5366	0
 	realme C11 2021	RMX3231	=	0
 	realme C15	RMX2180	=	0
