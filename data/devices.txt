@@ -10379,6 +10379,8 @@ DreamMaker
 	DreamMaker	DPLAY	=	0
 DreamPos
 	LeoPos7_EEA	=	DreamPos	0
+DreamSource
+	InteractiveFlatPanel	IF5075W76C	=	0
 Dreamax
 	DMX-ST7A	=	=	0
 Dreame
@@ -27196,6 +27198,7 @@ Majestic
 	TAB_918_PRO_4G	=	=	0
 	TAB_920_PLUS_4G	=	=	0
 	TAB_922_MAX	=	TAB 922 MAX	1
+	TAB_923_MAX	=	=	0
 Making Life Simple
 	Brace	iQM801	=	0
 	MLS Novel 3G	iQ181011N	=	0
@@ -32781,6 +32784,7 @@ Oppo
 	N5110	=	=	0
 	N5117	=	=	0
 	OPD2102A	OP5226L1	~	1
+	OPD2603	OP692BL1	~	1
 	OPG02_jp_kdi	OP4F39L1	OPG02	0
 	OPPO A1 5G	OP561D	PHS110	0
 	OPPO A18	OP575DL1	CPH2591	0
@@ -37393,6 +37397,8 @@ Redmi
 	REDMI Note 17 Pro 5G	iolite	2607DRA18T	0
 	REDMI Note 17 Pro Max 5G	brussels	2609FRA74G	0
 	REDMI Note 17 Pro Max 5G	brussels	2609FRA74I	0
+	REDMI Note 18	mist	M077CE	0
+	REDMI Note 18 Pro	zadar	M540BF	0
 	REDMI Pad 2	taiko	25040RP0AC	1
 	REDMI Pad 2 9.7	guitar	2603ARP14G	1
 	REDMI Pad 2 9.7 4G	erhu	2604ERP4DG	1
@@ -49998,6 +50004,8 @@ UTVbox
 UWIN
 	Aquarius	=	=	0
 	Draco	=	=	0
+UXD(sz)
+	A5-O	=	=	0
 Ubiquiti
 	USS	grizzlies_telefi4wm	~	0
 	UVP	capri_ubq_telefi5	~	0
@@ -53893,6 +53901,8 @@ XTRAGEN
 	XTCTR_201	RUGGED_TABLET	~	0
 XTRATECH_IGUANAPAD
 	X8MT16	=	=	0
+XTRIM PLAY
+	B866V2M-XTRIM	=	=	0
 XView
 	QUANTUM_Q10XPLUS	=	Quantum_Q10x+	0
 X_View
@@ -58795,6 +58805,7 @@ vivo
 	G5z	PD2531	V2531A	0
 	PA2535	DPD2345	PA2455	0
 	PA2535	DPD2345	~	0
+	Pad FE	VP2601	=	1
 	Pad SE 2s	DPD2424	PA2511	1
 	Pad5	DPD2437	PA2553	0
 	Pad6 Pro	DPD2540	PA2671	0

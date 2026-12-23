@@ -1,96 +1,54 @@
 {
-  "lastUpdated": "2026-12-22",
-  "newDevicesCount": 15,
+  "lastUpdated": "2026-12-23",
+  "newDevicesCount": 8,
   "newDevices": [
     [
-      "BMAX",
-      "I9_Plus_WiFi_EU",
-      "I9_Plus_WiFi",
-      "I9_Plus_WiFi"
-    ],
-    [
-      "CEPTER",
-      "CTABEVO146128",
-      "CTABEVO146128",
-      "CTABEVO146128"
-    ],
-    [
-      "Compaq",
-      "Qtab_87b",
-      "Qtab_87b",
-      "Qtab_87b"
-    ],
-    [
-      "Easymer",
-      "X6T_US",
-      "X6T",
-      "X6T"
-    ],
-    [
-      "Horion",
-      "Horion_M8AUltra",
-      "M8AUltra",
-      "M8AUltra"
-    ],
-    [
-      "LENIX",
-      "LENIX 100",
-      "LENIX_Standard",
-      "GH6121"
+      "DreamSource",
+      "InteractiveFlatPanel",
+      "IF5075W76C",
+      "IF5075W76C"
     ],
     [
       "Majestic",
-      "TAB_724",
-      "TAB_724",
-      "TAB_724"
-    ],
-    [
-      "Nordic",
-      "Funpad_10_W",
-      "Funpad_10_W",
-      "Funpad_10_W"
-    ],
-    [
-      "ORCATAB",
-      "ORCATAB_WT1",
-      "ORCATAB_WT1",
-      "WT1"
+      "TAB_923_MAX",
+      "TAB_923_MAX",
+      "TAB_923_MAX"
     ],
     [
       "Oppo",
-      "Reno17 5G",
-      "OP6681L1",
-      "CPH2975"
+      "OPD2603",
+      "OP692BL1",
+      "OPD2603"
     ],
     [
-      "PEICHENG",
-      "CP20A_PRO",
-      "CP20A_PRO",
-      "CP20A_PRO"
+      "Redmi",
+      "REDMI Note 18 Pro",
+      "zadar",
+      "M540BF"
     ],
     [
-      "SVITOO",
-      "P10_F_USA",
-      "P10_F",
-      "P10_F"
+      "Redmi",
+      "REDMI Note 18",
+      "mist",
+      "M077CE"
     ],
     [
-      "Vialis",
-      "B866V2FIX",
-      "B866V6N1_Vialis",
-      "N9700"
+      "UXD(sz)",
+      "A5-O",
+      "A5-O",
+      "A5-O"
     ],
     [
-      "Zinwa",
-      "Q28_EEA",
-      "Q28",
-      "Q28"
+      "XTRIM PLAY",
+      "B866V2M-XTRIM",
+      "B866V2M-XTRIM",
+      "B866V2M-XTRIM"
     ],
     [
-      "realme",
-      "RMX5399",
-      "RE67EF",
-      "RMX5399"
+      "vivo",
+      "Pad FE",
+      "VP2601",
+      "VP2601"
     ]
   ]
 }
