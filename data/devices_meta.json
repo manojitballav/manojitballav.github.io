@@ -1,54 +1,138 @@
 {
-  "lastUpdated": "2026-12-23",
-  "newDevicesCount": 8,
+  "lastUpdated": "2026-12-24",
+  "newDevicesCount": 22,
   "newDevices": [
     [
-      "DreamSource",
-      "InteractiveFlatPanel",
-      "IF5075W76C",
-      "IF5075W76C"
+      "ECOPAD",
+      "R20_EEA",
+      "R20",
+      "R20"
     ],
     [
-      "Majestic",
-      "TAB_923_MAX",
-      "TAB_923_MAX",
-      "TAB_923_MAX"
+      "ECOPAD",
+      "R20_ROW",
+      "R20",
+      "R20"
     ],
     [
-      "Oppo",
-      "OPD2603",
-      "OP692BL1",
-      "OPD2603"
+      "ECOPAD",
+      "R20_US",
+      "R20",
+      "R20"
     ],
     [
-      "Redmi",
-      "REDMI Note 18 Pro",
-      "zadar",
-      "M540BF"
+      "FOSSiBOT",
+      "C17_ROW",
+      "C17",
+      "C17"
     ],
     [
-      "Redmi",
-      "REDMI Note 18",
-      "mist",
-      "M077CE"
+      "KENSHI",
+      "1095EL1A",
+      "1095EL1A",
+      "1095EL1A"
     ],
     [
-      "UXD(sz)",
-      "A5-O",
-      "A5-O",
-      "A5-O"
+      "LINNEX",
+      "LX18_Pro_Max_BD",
+      "LX18_Pro_Max",
+      "LX18 Pro Max"
     ],
     [
-      "XTRIM PLAY",
-      "B866V2M-XTRIM",
-      "B866V2M-XTRIM",
-      "B866V2M-XTRIM"
+      "LoopDL",
+      "LoopPhone_EEA",
+      "LoopPhone",
+      "LoopPhone"
     ],
     [
-      "vivo",
-      "Pad FE",
-      "VP2601",
-      "VP2601"
+      "MIRAY",
+      "TABM_P86",
+      "TABM_P86",
+      "TABM_P86"
+    ],
+    [
+      "NX(Dubai)",
+      "NXE5001",
+      "NX_NXE5001",
+      "GS6806"
+    ],
+    [
+      "NX(Dubai)",
+      "NXE5001",
+      "NX_NXE5001",
+      "NXE5001"
+    ],
+    [
+      "OKING",
+      "OKS26Ultra-4G",
+      "OK17ProMax4G",
+      "OK17ProMax4G"
+    ],
+    [
+      "PateplayLab",
+      "PatePhone_01_EEA",
+      "PatePhone01",
+      "PatePhone 01"
+    ],
+    [
+      "Philips",
+      "T7280",
+      "T7280",
+      "T7280"
+    ],
+    [
+      "Pretech",
+      "L1009",
+      "L1009",
+      "L1009"
+    ],
+    [
+      "RAVOZ",
+      "RAVOZ_C20",
+      "C20",
+      "C20"
+    ],
+    [
+      "SEGO",
+      "SEGO_Pixel",
+      "SEGO_Pixel",
+      "SEGO Pixel"
+    ],
+    [
+      "TOPELOTEK",
+      "ZIDS_701_EEA",
+      "ZIDS_701_EEA",
+      "ZIDS_701"
+    ],
+    [
+      "Techview",
+      "Techview_S16PRO",
+      "Techview_S16PRO",
+      "S16PRO"
+    ],
+    [
+      "Ulefone",
+      "Armor X18",
+      "GQ3135TH2",
+      "Armor X18"
+    ],
+    [
+      "Unihertz",
+      "AG-A82",
+      "A82",
+      "A82"
+    ],
+    [
+      "Zuum",
+      "MAGNO_S1",
+      "MAGNO_S1",
+      "MAGNO S"
+    ],
+    [
+      "fezawio",
+      "F12_C",
+      "F12_C",
+      "F12_C"
     ]
   ]
 }

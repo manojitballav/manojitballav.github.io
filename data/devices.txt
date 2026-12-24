@@ -10536,6 +10536,9 @@ ECOPAD
 	C5Pro_US	C5Pro	=	0
 	K12L1	=	=	0
 	K90	=	=	0
+	R20_EEA	R20	=	0
+	R20_ROW	R20	=	0
+	R20_US	R20	=	0
 	T60_US	T60	=	0
 ECS
 	RealPad MA7BX2	RealPad_MA7BX2_1	~	0
@@ -11876,6 +11879,7 @@ FOSSiBOT
 	C17 Pro	C17_Pro	~	0
 	C17 SE	C17_SE	~	0
 	C17_Lite_EEA	C17_Lite	C17 Lite	0
+	C17_ROW	C17	=	0
 	C17_X_EEA_GO	C17_X	C17 X	0
 	DT1 Lite	DT1_Lite	~	0
 	DT1_Lite	=	DT1 Lite	0
@@ -21569,6 +21573,7 @@ KENSHI
 	101HH1C	=	=	0
 	101HZ1B	=	=	0
 	101HZ1C	=	=	0
+	1095EL1A	=	=	0
 	8HH1A	=	=	0
 	8HH1B	=	=	0
 	8HZ1A	=	=	0
@@ -24393,6 +24398,7 @@ LIFEPHONE
 	a1	=	=	0
 LINNEX
 	LI22	=	=	0
+	LX18_Pro_Max_BD	LX18_Pro_Max	LX18 Pro Max	0
 LINSAY
 	F-7HD2CORE / F-7HD4CORE / F-10HD2CORE /F-10XHD4CORE	F-7HD2CORE	LINSAY F-7HD2CORE/F-7HD4CORE/F-10HD2CORE/F-10XHD4CORE	0
 LISTO
@@ -26486,6 +26492,8 @@ Logitech
 	Revue	ka	~	0
 Look2innovate
 	LKTABLET3	Look3	=	0
+LoopDL
+	LoopPhone_EEA	LoopPhone	=	0
 Louis Vuitton
 	Tambour Horizon	ling	Tambour	0
 	Tambour Horizon	sundial	Tambour	0
@@ -26856,6 +26864,7 @@ MIRAY
 	R4	=	=	0
 	R4_GTV	=	R4G	0
 	TABM_P1095	=	=	0
+	TABM_P86	=	=	0
 	TM4G_1006	=	=	0
 	TM4G_806	=	=	0
 	TPM4G_105	=	=	0
@@ -30779,6 +30788,9 @@ NVIDIA
 	TegraNote	tegranote7c	Tegra Note 7	0
 NW(NORWIN)
 	NW1	=	=	0
+NX(Dubai)
+	NXE5001	NX_NXE5001	GS6806	0
+	NXE5001	NX_NXE5001	~	0
 NYX Mobile
 	A1	NYX_A1	=	0
 	ARGON	=	=	0
@@ -31692,6 +31704,7 @@ OKAPI
 	Tab10	=	=	0
 OKING
 	OK17ProMax4G	=	=	0
+	OKS26Ultra-4G	OK17ProMax4G	=	0
 OKSI
 	GEN-10	=	=	0
 	GT1001	=	=	0
@@ -34742,6 +34755,8 @@ Partner_Tech
 Pastigio
 	P15	M10T2_P15	~	0
 	SMY_17_M07R6_EEA	SMY-17-M07R6	=	0
+PateplayLab
+	PatePhone_01_EEA	PatePhone01	PatePhone 01	0
 Pavapro
 	PavaPro7bk	Pavapro7bk	=	0
 	Pavapro10	Pavapro10bk	=	0
@@ -34964,6 +34979,7 @@ Philips
 	Smart TV	queenstown	Philips 4K A1	2
 	Smart TV	sindap	PHILIPS 4K TV	2
 	T7250	=	=	0
+	T7280	=	=	0
 	T7305L_EEA	T7305L	=	0
 	T7305L_RU	T7305L	=	0
 	T7305L_TU	T7305L	=	0
@@ -36043,6 +36059,7 @@ Pretech
 	1108	1108A	L1108	0
 	1108A	=	L1108	0
 	L1008	=	=	0
+	L1009	=	=	0
 	L1108	=	P301_L1108	0
 	L1208	=	=	0
 	WP101	=	=	0
@@ -36790,6 +36807,7 @@ RAVOZ
 	RAVOZ Z7	RAVOZ_Z7	~	0
 	RAVOZ Z7 Pro	RAVOZ_Z7_Pro	~	0
 	RAVOZ_A7_PRO	=	=	0
+	RAVOZ_C20	C20	=	0
 	RAVOZ_V2	=	RAVOZ V2	0
 	RAVOZ_V3	=	RAVOZ V3	0
 	RAVOZ_V5	=	RAVOZ V5	0
@@ -38312,6 +38330,7 @@ SEGO
 	SEGO_EPIC_X	EPIC_X	EPIC X	0
 	SEGO_NOTE_80	=	NOTE 80	0
 	SEGO_NOTE_80	=	NOTE_80	0
+	SEGO_Pixel	=	SEGO Pixel	0
 	SEGO_S24	S24	=	0
 	SEGO_Smart_20_HD	=	Smart 20 HD	0
 	SEGO_Smart_20_HD	=	Smart_20_HD	0
@@ -47870,6 +47889,7 @@ TOPELOTEK
 	Y8	=	=	0
 	ZIDS701_A	ZIDS_701	=	0
 	ZIDS_701	=	=	0
+	ZIDS_701_EEA	=	ZIDS_701	0
 	ZIDS_701_US	=	ZIDS_701	0
 TOPJOY
 	PNC450	=	=	0
@@ -48214,6 +48234,7 @@ Techview
 	S17Pro_Sub	=	=	0
 	S18Pro	=	=	0
 	Tech_Pad_A13	=	=	0
+	Techview_S16PRO	=	S16PRO	0
 	Techview_Tab_80_LTE	Tab_80_LTE	=	0
 Teclast
 	APEX_P10HD_PRO	=	=	0
@@ -50090,6 +50111,7 @@ Ulefone
 	Armor X17 Pro	GQ3133TH1	Armor X17 Ultra	0
 	Armor X17 Pro	GQ3133TH3	~	0
 	Armor X17 Ultra	GQ3133TH3	Armor X17 Pro	0
+	Armor X18	GQ3135TH2	~	0
 	Armor X2	Armor_X2	=	0
 	Armor X31	GQ5015RH1	~	0
 	Armor X31 Pro	GQ5015AH1	~	0
@@ -50531,6 +50553,7 @@ Unifone
 	Q6511Y	=	=	0
 	U5_Breeze	=	=	0
 Unihertz
+	AG-A82	A82	=	0
 	Atom	=	=	0
 	Atom_L	=	=	0
 	Atom_XL	=	=	0
@@ -57012,6 +57035,7 @@ Zuum
 	MAGNO_P1	=	MAGNO P1	0
 	MAGNO_P4	=	MAGNO P4	0
 	MAGNO_R_II	=	MAGNO R II	0
+	MAGNO_S1	=	MAGNO S	0
 	MAGNO_Z	=	MAGNO Z	0
 	Magno Pro	Magno_Pro	~	0
 	NOVA_10	=	=	0
@@ -57345,6 +57369,7 @@ fezawio
 	F11_U_US	=	=	0
 	F11_V_EEA	=	=	0
 	F11_V_US	=	=	0
+	F12_C	=	=	0
 	F12_EEA	=	=	0
 	F12_E_EEA	=	F12_E	0
 	F12_US	=	=	0
