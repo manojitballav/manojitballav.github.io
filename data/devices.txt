@@ -211,6 +211,7 @@ AEEZO
 	TK809_EEA	=	=	0
 	TP1001	=	=	0
 	TP901	=	=	0
+	X6B_E	X6B	=	0
 AFRICELL
 	S10	=	afriphone S10	0
 AG Mobile
@@ -3881,6 +3882,7 @@ BGH S.A.
 	fushan_BGH	hamamatsucho	Smart TV	2
 	xiaoyushan-bgh	xiaoyushan	HiSmartTV A4	0
 BIGWALNUT
+	BIGWALNUT_B3	=	=	0
 	BIGWALNUT_B5	=	=	0
 	BIGWALNUT_B7	=	=	0
 BILIMLI
@@ -6268,6 +6270,7 @@ CEPTER
 	CTABERA101	=	=	0
 	CTABERAV2	=	=	0
 	CTABEVO146128	=	=	0
+	CTABEVO6128	=	=	0
 	CTABEVOP12	=	=	0
 	CTABEVOS14	=	=	0
 	CTABLOTUS11KB	=	=	0
@@ -7449,6 +7452,7 @@ Clevertouch
 	Clevertouch LUX Mini	rk3588_t	LUX_Mini_Module	0
 	Clevertouch_Focus	Interactive_Flat_Panel	FOCUS	0
 	IMPACT Lux	rk3588_t	Impact_Lux_Display	0
+	Interactive_Touchscreen_Display	Clevertouch_Unify	IFPD3576_Pro	0
 	Pro-C	rk3576_u	Pro_C_Display	0
 	Pro_Series_3	rk3576_u	Pro_Series_3_Display	0
 	UX Pro Edge	rk3588_t	UX_Pro_Edge_Display	0
@@ -8586,6 +8590,7 @@ DEERTiME
 	E6_US	=	=	0
 	E9-EU	=	=	0
 	E9-W	=	=	0
+	E9_C	=	=	0
 	E9_E	=	=	0
 	E9_EEA	=	=	0
 	E9_US	=	=	0
@@ -9587,6 +9592,7 @@ Digit
 	NOTE 16	NOTE_16	~	0
 	NOTE 20	NOTE_20	~	0
 	Sonic Lite	Sonic_Lite	~	0
+	Sonic_Lite_EG	Sonic_Lite_S	Sonic Lite	0
 	Sonic_One	=	Sonic One	0
 	Sonic_Pro	Sonic_pro	Digit Sonic Pro	0
 	Sonic_Pro_PK	Sonic_pro	Digit Sonic Pro	0
@@ -15187,6 +15193,7 @@ HUGEROCK
 	T-Smart-H72	H72-5G-M60	T-Smart	0
 	T-Smart-H72-4G	H72-4G-M50	T-Smart	0
 HUIHUANG
+	C3017_EEA	C3017	=	0
 	C90	=	=	0
 	C90_EEA	C90	=	0
 	C90_US	C90	=	0
@@ -15629,6 +15636,7 @@ Helio
 	helio_62	=	helio 62	0
 	helio_63	=	helio 63	0
 	helio_65	=	helio 65	0
+	helio_VOLT_30	=	helio VOLT 30	0
 HelloPro
 	A900	=	=	0
 	PK81R	=	=	0
@@ -16662,6 +16670,7 @@ Hometech
 	ALFA10MX	=	=	0
 	ALFA10MX	=	Alfa 10MX	0
 	ALFA10MX	=	Alfa 11BT Lite	0
+	ALFA10SP	=	=	0
 	ALFA10TB	=	=	0
 	ALFA10TX	=	=	0
 	ALFA10TX_PRO	=	=	0
@@ -21574,6 +21583,7 @@ KENSHI
 	101HZ1B	=	=	0
 	101HZ1C	=	=	0
 	1095EL1A	=	=	0
+	1095EL1A_ROW	1095EL1A	=	0
 	8HH1A	=	=	0
 	8HH1B	=	=	0
 	8HZ1A	=	=	0
@@ -24398,6 +24408,7 @@ LIFEPHONE
 	a1	=	=	0
 LINNEX
 	LI22	=	=	0
+	LX18_Pro_Max	=	LX18 Pro Max	0
 	LX18_Pro_Max_BD	LX18_Pro_Max	LX18 Pro Max	0
 LINSAY
 	F-7HD2CORE / F-7HD4CORE / F-10HD2CORE /F-10XHD4CORE	F-7HD2CORE	LINSAY F-7HD2CORE/F-7HD4CORE/F-10HD2CORE/F-10XHD4CORE	0
@@ -26068,6 +26079,7 @@ Lephone
 Lesia
 	BRIGHT_18	=	=	0
 	BRIGHT_20	=	BRIGHT 20	0
+	BRIGHT_20C	=	=	0
 	BRIGHT_3	=	BRIGHT 3	0
 	BRIGHT_6	=	BRIGHT 6	0
 	BRIGHT_9	=	=	0
@@ -26561,6 +26573,8 @@ M-Horse
 	M3	=	=	0
 	M5	=	=	0
 	MHORSE M	M_HORSE_M	=	0
+	M_18_ProMax	=	=	0
+	M_18_ProMax_RU	M_18_ProMax	=	0
 	M_HORSE_M26	=	M26	0
 	Note 50 Pro Max	Note_50_Pro_Max	~	0
 	P1	=	=	0
@@ -28359,6 +28373,7 @@ Mintt
 	MinttM3	Mintt_M3	Mintt M3	0
 	MinttM3	Mintt_M3	Mintt__M3	0
 	MinttPoro	=	=	0
+	Mintt_P10	=	=	0
 	Mintt_T11_SE	=	Mintt T11 SE	0
 	Mintt_T3_SE	=	Mintt T3 SE	0
 	Mintt_Tab_T1	=	=	0
@@ -28800,6 +28815,8 @@ Mobiwire
 	Kwanita	=	KWANITA	0
 	Lonan	=	=	0
 	MTN	GH6733_Pro	H6733 Pro	0
+	MTN Max 4G	H6033	=	0
+	MTN Max Pro 5G	GH67A1	H67A1	0
 	MobiTab	WM26	=	0
 	MobiWire Halona	Halona	=	0
 	MobiWire Kanuna	Kanuna_MobiWire	KANUNA	0
@@ -34256,6 +34273,7 @@ PROTON
 	Glory_i30	=	=	0
 	HyperX	=	=	0
 	Infinity 8	Infinity_8	~	0
+	Maxtab-PLUS	=	Maxtab_Plus	0
 	NitroX	Proton_NitroX	~	0
 	P25 Ultra	P25_Ultra	~	0
 	PROTON 2K Android	lasalle	~	0
@@ -38315,6 +38333,7 @@ SEGO
 	EPIC_Vision	=	EPIC Vision	0
 	EPICa	=	=	0
 	Hot_100	=	Hot 100	0
+	Hot_200G	=	Hot 200	0
 	MATE_10	=	MATE 10	0
 	NOTE80 Pro+	NOTE80_Pro_Plus	NOTE80_Pro+	0
 	Note 80 Ultra	SEGO_Note_80_Ultra	~	0
@@ -38510,6 +38529,7 @@ SKYEGG
 	K13_C	=	=	0
 	K13_E	=	=	0
 	K13_EEA	=	=	0
+	K13_U	=	=	0
 	K13_US	=	=	0
 	K15_EEA	=	=	0
 	K15_US	=	=	0
@@ -58310,6 +58330,7 @@ raemond
 	M90_MAX_ROW	=	M90_MAX	0
 	M90_MAX_US	=	M90 MAX	0
 	M90_MAX_US	=	M90_MAX	0
+	M90_US_B	=	M90	0
 	S90_ROW_BND	=	S90	0
 	T30_ROW	=	T30	0
 	X70_EEA	X70	=	0

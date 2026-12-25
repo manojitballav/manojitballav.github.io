@@ -1,138 +1,132 @@
 {
-  "lastUpdated": "2026-12-24",
-  "newDevicesCount": 22,
+  "lastUpdated": "2026-12-25",
+  "newDevicesCount": 21,
   "newDevices": [
     [
-      "ECOPAD",
-      "R20_EEA",
-      "R20",
-      "R20"
+      "AEEZO",
+      "X6B_E",
+      "X6B",
+      "X6B"
     ],
     [
-      "ECOPAD",
-      "R20_ROW",
-      "R20",
-      "R20"
+      "BIGWALNUT",
+      "BIGWALNUT_B3",
+      "BIGWALNUT_B3",
+      "BIGWALNUT_B3"
     ],
     [
-      "ECOPAD",
-      "R20_US",
-      "R20",
-      "R20"
+      "CEPTER",
+      "CTABEVO6128",
+      "CTABEVO6128",
+      "CTABEVO6128"
     ],
     [
-      "FOSSiBOT",
-      "C17_ROW",
-      "C17",
-      "C17"
+      "Clevertouch",
+      "Interactive_Touchscreen_Display",
+      "Clevertouch_Unify",
+      "IFPD3576_Pro"
+    ],
+    [
+      "DEERTiME",
+      "E9_C",
+      "E9_C",
+      "E9_C"
+    ],
+    [
+      "Digit",
+      "Sonic_Lite_EG",
+      "Sonic_Lite_S",
+      "Sonic Lite"
+    ],
+    [
+      "HUIHUANG",
+      "C3017_EEA",
+      "C3017",
+      "C3017"
+    ],
+    [
+      "Helio",
+      "helio_VOLT_30",
+      "helio_VOLT_30",
+      "helio VOLT 30"
+    ],
+    [
+      "Hometech",
+      "ALFA10SP",
+      "ALFA10SP",
+      "ALFA10SP"
     ],
     [
       "KENSHI",
-      "1095EL1A",
+      "1095EL1A_ROW",
       "1095EL1A",
       "1095EL1A"
     ],
     [
       "LINNEX",
-      "LX18_Pro_Max_BD",
+      "LX18_Pro_Max",
       "LX18_Pro_Max",
       "LX18 Pro Max"
     ],
     [
-      "LoopDL",
-      "LoopPhone_EEA",
-      "LoopPhone",
-      "LoopPhone"
+      "Lesia",
+      "BRIGHT_20C",
+      "BRIGHT_20C",
+      "BRIGHT_20C"
     ],
     [
-      "MIRAY",
-      "TABM_P86",
-      "TABM_P86",
-      "TABM_P86"
+      "M-Horse",
+      "M_18_ProMax",
+      "M_18_ProMax",
+      "M_18_ProMax"
     ],
     [
-      "NX(Dubai)",
-      "NXE5001",
-      "NX_NXE5001",
-      "GS6806"
+      "M-Horse",
+      "M_18_ProMax_RU",
+      "M_18_ProMax",
+      "M_18_ProMax"
     ],
     [
-      "NX(Dubai)",
-      "NXE5001",
-      "NX_NXE5001",
-      "NXE5001"
+      "Mintt",
+      "Mintt_P10",
+      "Mintt_P10",
+      "Mintt_P10"
     ],
     [
-      "OKING",
-      "OKS26Ultra-4G",
-      "OK17ProMax4G",
-      "OK17ProMax4G"
+      "Mobiwire",
+      "MTN Max 4G",
+      "H6033",
+      "H6033"
     ],
     [
-      "PateplayLab",
-      "PatePhone_01_EEA",
-      "PatePhone01",
-      "PatePhone 01"
+      "Mobiwire",
+      "MTN Max Pro 5G",
+      "GH67A1",
+      "H67A1"
     ],
     [
-      "Philips",
-      "T7280",
-      "T7280",
-      "T7280"
-    ],
-    [
-      "Pretech",
-      "L1009",
-      "L1009",
-      "L1009"
-    ],
-    [
-      "RAVOZ",
-      "RAVOZ_C20",
-      "C20",
-      "C20"
+      "PROTON",
+      "Maxtab-PLUS",
+      "Maxtab-PLUS",
+      "Maxtab_Plus"
     ],
     [
       "SEGO",
-      "SEGO_Pixel",
-      "SEGO_Pixel",
-      "SEGO Pixel"
+      "Hot_200G",
+      "Hot_200G",
+      "Hot 200"
     ],
     [
-      "TOPELOTEK",
-      "ZIDS_701_EEA",
-      "ZIDS_701_EEA",
-      "ZIDS_701"
+      "SKYEGG",
+      "K13_U",
+      "K13_U",
+      "K13_U"
     ],
     [
-      "Techview",
-      "Techview_S16PRO",
-      "Techview_S16PRO",
-      "S16PRO"
-    ],
-    [
-      "Ulefone",
-      "Armor X18",
-      "GQ3135TH2",
-      "Armor X18"
-    ],
-    [
-      "Unihertz",
-      "AG-A82",
-      "A82",
-      "A82"
-    ],
-    [
-      "Zuum",
-      "MAGNO_S1",
-      "MAGNO_S1",
-      "MAGNO S"
-    ],
-    [
-      "fezawio",
-      "F12_C",
-      "F12_C",
-      "F12_C"
+      "raemond",
+      "M90_US_B",
+      "M90_US_B",
+      "M90"
     ]
   ]
 }
