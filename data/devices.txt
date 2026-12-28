@@ -375,6 +375,7 @@ ALT.mive
 	Kids Phone 2	odin2	AT-M150	0
 	Style Folder	thor	AT-M120	0
 	Style Folder 2	thor2	AT-M140	0
+	Style Folder 3	thor3	AT-M160	0
 ALTOP
 	ALTOP E board	AIEDLA	A SENSE	0
 AMCON
@@ -816,6 +817,7 @@ AZPEN
 	A780G	=	=	0
 	A780G1	=	A780G	0
 	A780G1	=	=	0
+	A780G2	=	A780G	0
 	A920	wing-ibt	~	0
 	C-603	=	=	0
 	G680	Blaze_8	~	0
@@ -5320,6 +5322,7 @@ Blackview
 	WAVE 10C	WAVE_10C	~	0
 	WAVE 2C	WAVE_2C	~	0
 	WAVE 3	WAVE_3	~	0
+	WAVE 5C	WAVE_5C	~	0
 	WAVE 6C	WAVE6C	~	0
 	WAVE 7C	WAVE_7C	~	0
 	WAVE 8	WAVE_8	~	0
@@ -8552,7 +8555,10 @@ DANDOON
 	A2	=	=	0
 DARVEEN
 	RTC_M102	=	=	0
+	RTC_M102_ROW	RTC_M102_HD	RTC_M102	0
+	RTC_M102_US	RTC_M102	=	0
 	RTC_M82	=	=	0
+	RTC_M82_US	RTC_M82	=	0
 DBM Maroc
 	ACCENT SURF 1000	SURF1000	=	0
 	Accent Speed Y2	Speed-Y2	=	0
@@ -10160,6 +10166,7 @@ Doogee
 	U11 Pro Kid	T2UKid	U11 Kid Pro	0
 	U12	P7C	~	0
 	U13	P5C	~	0
+	U13	P5C-2	~	0
 	U14	P6R	~	0
 	U8	RK3	~	0
 	U8 Kid	RK3KID	~	0
@@ -27211,6 +27218,7 @@ Majestic
 	TAB_811_4G	=	=	0
 	TAB_812_4G	=	=	0
 	TAB_814	=	=	0
+	TAB_824_PLUS	=	=	0
 	TAB_847_3G	=	=	0
 	TAB_911_3G	=	=	0
 	TAB_912_4G	=	=	0
@@ -27273,6 +27281,7 @@ Mantra
 MapleSystems
 	RT1308B	=	=	0
 	RT1310B	=	=	0
+	RT1310B_US	RT1310B_HD	RT1310B	0
 MarQ
 	DV6067H	=	=	0
 	MarQ	bangbae	MarQ 4K Android TV	2
@@ -32927,6 +32936,7 @@ Oppo
 	Pad 5	OP6573L1	OPD2503	1
 	Pad 5 Pro	OP6546L1	OPD2511	1
 	Pad 5 Pro	OP6579L1	OPD2512	1
+	Pad 6	OP6932L1	OPD2620	1
 	Pad 6 F Lite Edition	OP692CL1	OPD2615	1
 	Pad 6 F/Pad 6 F Matte Display Edition	OP692CL1	OPD2604	1
 	Pad 6 F/Pad 6 F Matte Display Edition	OP692CL1	OPD2605	1
@@ -38342,6 +38352,7 @@ SEGO
 	Orbit O1	Orbit_O1	~	0
 	Orbit O2	Orbit_O2	O2	0
 	Orbit O2	Orbit_O2	~	0
+	Orbit O5	Orbit_O5	~	0
 	S24 Neo	S24_Neo	~	0
 	S25	=	=	0
 	S25 Neo	S25_Neo	~	0
@@ -49557,6 +49568,7 @@ Topwise
 	SK210	=	=	0
 	SK210S	=	=	0
 	SK315	=	=	0
+	SK321S	=	=	0
 Torex
 	Rugged_tablets	Torex8plus	=	0
 Tormaxx
@@ -50682,6 +50694,7 @@ UnoPhone
 	UNO_Prime6	=	Prime6	0
 Unonu
 	N63A	=	UNONU N63	0
+	UL65	=	=	0
 	UN55L	=	=	0
 	UNONU N65 LITE	UNONU_N65_LITE	~	0
 	UNONU U4001	UNONU_U4001	U4001	0
@@ -58056,6 +58069,8 @@ incar
 	E38_RU	E38	=	0
 	OMR104GT25-L	R10_4G	=	0
 	TL65611S01	=	=	0
+inclo
+	INCLO	templeton	INCLO SMART TV	2
 indigi
 	G4i	=	=	0
 inefi
@@ -58836,7 +58851,9 @@ vatenick
 verifone
 	IX90_CQA1103	=	=	0
 	IX90_CQA1103_EEA	=	=	0
+	Softpos portable	vs102p	VS102-P	0
 	VG1	VG100	=	0
+	Verifone Victa SoftPOS Mobile	vs102m	VS102-M	0
 	vg102	VG102	=	0
 	vg102_us	VG102	=	0
 videocon
@@ -59055,6 +59072,8 @@ vivo
 	vivo V50 Lite 5G	V2440	V2450	0
 viwoods
 	T18A	=	=	0
+vtech
+	vtech VKS 10	vtech_VKS_10	E940-3080-00	0
 waiputv
 	Hybrid Stick	SEI730WP	~	0
 	waipu tv stick	SEI700WP	~	2

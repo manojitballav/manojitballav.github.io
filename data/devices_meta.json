@@ -1,132 +1,108 @@
 {
-  "lastUpdated": "2026-12-25",
-  "newDevicesCount": 21,
+  "lastUpdated": "2026-12-28",
+  "newDevicesCount": 17,
   "newDevices": [
     [
-      "AEEZO",
-      "X6B_E",
-      "X6B",
-      "X6B"
+      "ALT.mive",
+      "Style Folder 3",
+      "thor3",
+      "AT-M160"
     ],
     [
-      "BIGWALNUT",
-      "BIGWALNUT_B3",
-      "BIGWALNUT_B3",
-      "BIGWALNUT_B3"
+      "AZPEN",
+      "A780G2",
+      "A780G2",
+      "A780G"
     ],
     [
-      "CEPTER",
-      "CTABEVO6128",
-      "CTABEVO6128",
-      "CTABEVO6128"
+      "Blackview",
+      "WAVE 5C",
+      "WAVE_5C",
+      "WAVE 5C"
     ],
     [
-      "Clevertouch",
-      "Interactive_Touchscreen_Display",
-      "Clevertouch_Unify",
-      "IFPD3576_Pro"
+      "DARVEEN",
+      "RTC_M102_ROW",
+      "RTC_M102_HD",
+      "RTC_M102"
     ],
     [
-      "DEERTiME",
-      "E9_C",
-      "E9_C",
-      "E9_C"
+      "DARVEEN",
+      "RTC_M102_US",
+      "RTC_M102",
+      "RTC_M102"
     ],
     [
-      "Digit",
-      "Sonic_Lite_EG",
-      "Sonic_Lite_S",
-      "Sonic Lite"
+      "DARVEEN",
+      "RTC_M82_US",
+      "RTC_M82",
+      "RTC_M82"
     ],
     [
-      "HUIHUANG",
-      "C3017_EEA",
-      "C3017",
-      "C3017"
+      "Doogee",
+      "U13",
+      "P5C-2",
+      "U13"
     ],
     [
-      "Helio",
-      "helio_VOLT_30",
-      "helio_VOLT_30",
-      "helio VOLT 30"
+      "Majestic",
+      "TAB_824_PLUS",
+      "TAB_824_PLUS",
+      "TAB_824_PLUS"
     ],
     [
-      "Hometech",
-      "ALFA10SP",
-      "ALFA10SP",
-      "ALFA10SP"
+      "MapleSystems",
+      "RT1310B_US",
+      "RT1310B_HD",
+      "RT1310B"
     ],
     [
-      "KENSHI",
-      "1095EL1A_ROW",
-      "1095EL1A",
-      "1095EL1A"
-    ],
-    [
-      "LINNEX",
-      "LX18_Pro_Max",
-      "LX18_Pro_Max",
-      "LX18 Pro Max"
-    ],
-    [
-      "Lesia",
-      "BRIGHT_20C",
-      "BRIGHT_20C",
-      "BRIGHT_20C"
-    ],
-    [
-      "M-Horse",
-      "M_18_ProMax",
-      "M_18_ProMax",
-      "M_18_ProMax"
-    ],
-    [
-      "M-Horse",
-      "M_18_ProMax_RU",
-      "M_18_ProMax",
-      "M_18_ProMax"
-    ],
-    [
-      "Mintt",
-      "Mintt_P10",
-      "Mintt_P10",
-      "Mintt_P10"
-    ],
-    [
-      "Mobiwire",
-      "MTN Max 4G",
-      "H6033",
-      "H6033"
-    ],
-    [
-      "Mobiwire",
-      "MTN Max Pro 5G",
-      "GH67A1",
-      "H67A1"
-    ],
-    [
-      "PROTON",
-      "Maxtab-PLUS",
-      "Maxtab-PLUS",
-      "Maxtab_Plus"
+      "Oppo",
+      "Pad 6",
+      "OP6932L1",
+      "OPD2620"
     ],
     [
       "SEGO",
-      "Hot_200G",
-      "Hot_200G",
-      "Hot 200"
+      "Orbit O5",
+      "Orbit_O5",
+      "Orbit O5"
     ],
     [
-      "SKYEGG",
-      "K13_U",
-      "K13_U",
-      "K13_U"
+      "Topwise",
+      "SK321S",
+      "SK321S",
+      "SK321S"
     ],
     [
-      "raemond",
-      "M90_US_B",
-      "M90_US_B",
-      "M90"
+      "Unonu",
+      "UL65",
+      "UL65",
+      "UL65"
+    ],
+    [
+      "inclo",
+      "INCLO",
+      "templeton",
+      "INCLO SMART TV"
+    ],
+    [
+      "verifone",
+      "Softpos portable",
+      "vs102p",
+      "VS102-P"
+    ],
+    [
+      "verifone",
+      "Verifone Victa SoftPOS Mobile",
+      "vs102m",
+      "VS102-M"
+    ],
+    [
+      "vtech",
+      "vtech VKS 10",
+      "vtech_VKS_10",
+      "E940-3080-00"
     ]
   ]
 }
