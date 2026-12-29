@@ -7630,6 +7630,7 @@ Compaq
 	Q5	=	=	0
 	Q5 PRO	Q5_PRO	=	0
 	Q6	=	=	0
+	Q7_ROW	=	Q7	0
 	QT10	Compaq_QT10	~	0
 	QT10	=	=	0
 	QT11AVHE464M	Q_PAD	=	0
@@ -31516,6 +31517,7 @@ Nothing
 	Nothing Phone (4a)	Frogger	A069	0
 	Nothing Phone (4a) Pro	FroggerPro	A069P	0
 	Nothing Phone (4b)	SuperContra	A009P	0
+	Nothing Phone (4c)	Mappy	A036	0
 	Phone (3a) Lite	Galaxian	A001T	0
 Nous
 	Fabulous	NS5005	=	0
@@ -31841,6 +31843,7 @@ OPEN
 ORBYS
 	F20	=	=	0
 	F21	=	=	0
+	TS16	touch_serie_16	~	0
 ORCA
 	Kuwait	tamachi	ORCA FHD Android TV	2
 	Kuwait	yeongdeungpo	ORCA UHD Android TV	2
@@ -51189,6 +51192,9 @@ Vava
 Vaxcare
 	VAX114	=	=	0
 	VaxHub2	=	=	0
+Vcivik
+	K11Pro	=	=	0
+	KT156MAX	=	=	0
 Vectra
 	Vectra 4K Box	DV8519-Vectra	~	0
 Vectron_Systems_AG
@@ -54316,7 +54322,10 @@ Xiaomi
 	Xiaomi 17T Pro	warhol	2602EPTC0R	0
 	Xiaomi 17T Pro	warhol	M025EC	0
 	Xiaomi 18 Fold	lhasa	2608BPX34C	0
+	Xiaomi 18 Pro	hongkong	2609BPN61G	0
 	Xiaomi 18 Pro	hongkong	M610BB	0
+	Xiaomi 18 Pro Max	madrid	2611FPNFAG	0
+	Xiaomi 18 Pro Max	madrid	2611FPNFAR	0
 	Xiaomi 18 Pro Max	madrid	M154FF	0
 	Xiaomi Civi	mona	2109119BC	0
 	Xiaomi Civi 1S	zijin	2109119BC	0

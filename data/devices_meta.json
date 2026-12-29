@@ -1,108 +1,54 @@
 {
-  "lastUpdated": "2026-12-28",
-  "newDevicesCount": 17,
+  "lastUpdated": "2026-12-29",
+  "newDevicesCount": 8,
   "newDevices": [
     [
-      "ALT.mive",
-      "Style Folder 3",
-      "thor3",
-      "AT-M160"
+      "Compaq",
+      "Q7_ROW",
+      "Q7_ROW",
+      "Q7"
     ],
     [
-      "AZPEN",
-      "A780G2",
-      "A780G2",
-      "A780G"
+      "Nothing",
+      "Nothing Phone (4c)",
+      "Mappy",
+      "A036"
     ],
     [
-      "Blackview",
-      "WAVE 5C",
-      "WAVE_5C",
-      "WAVE 5C"
+      "ORBYS",
+      "TS16",
+      "touch_serie_16",
+      "TS16"
     ],
     [
-      "DARVEEN",
-      "RTC_M102_ROW",
-      "RTC_M102_HD",
-      "RTC_M102"
+      "Vcivik",
+      "K11Pro",
+      "K11Pro",
+      "K11Pro"
     ],
     [
-      "DARVEEN",
-      "RTC_M102_US",
-      "RTC_M102",
-      "RTC_M102"
+      "Vcivik",
+      "KT156MAX",
+      "KT156MAX",
+      "KT156MAX"
     ],
     [
-      "DARVEEN",
-      "RTC_M82_US",
-      "RTC_M82",
-      "RTC_M82"
+      "Xiaomi",
+      "Xiaomi 18 Pro Max",
+      "madrid",
+      "2611FPNFAG"
     ],
     [
-      "Doogee",
-      "U13",
-      "P5C-2",
-      "U13"
+      "Xiaomi",
+      "Xiaomi 18 Pro Max",
+      "madrid",
+      "2611FPNFAR"
     ],
     [
-      "Majestic",
-      "TAB_824_PLUS",
-      "TAB_824_PLUS",
-      "TAB_824_PLUS"
-    ],
-    [
-      "MapleSystems",
-      "RT1310B_US",
-      "RT1310B_HD",
-      "RT1310B"
-    ],
-    [
-      "Oppo",
-      "Pad 6",
-      "OP6932L1",
-      "OPD2620"
-    ],
-    [
-      "SEGO",
-      "Orbit O5",
-      "Orbit_O5",
-      "Orbit O5"
-    ],
-    [
-      "Topwise",
-      "SK321S",
-      "SK321S",
-      "SK321S"
-    ],
-    [
-      "Unonu",
-      "UL65",
-      "UL65",
-      "UL65"
-    ],
-    [
-      "inclo",
-      "INCLO",
-      "templeton",
-      "INCLO SMART TV"
-    ],
-    [
-      "verifone",
-      "Softpos portable",
-      "vs102p",
-      "VS102-P"
-    ],
-    [
-      "verifone",
-      "Verifone Victa SoftPOS Mobile",
-      "vs102m",
-      "VS102-M"
-    ],
-    [
-      "vtech",
-      "vtech VKS 10",
-      "vtech_VKS_10",
-      "E940-3080-00"
+      "Xiaomi",
+      "Xiaomi 18 Pro",
+      "hongkong",
+      "2609BPN61G"
     ]
   ]
 }
