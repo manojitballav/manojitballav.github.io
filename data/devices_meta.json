@@ -1,54 +1,78 @@
 {
-  "lastUpdated": "2026-12-29",
-  "newDevicesCount": 8,
+  "lastUpdated": "2026-12-30",
+  "newDevicesCount": 12,
   "newDevices": [
     [
-      "Compaq",
-      "Q7_ROW",
-      "Q7_ROW",
-      "Q7"
+      "BMobile",
+      "ORBIT_MAX_TG07",
+      "ORBIT_MAX",
+      "ORBIT_MAX"
     ],
     [
-      "Nothing",
-      "Nothing Phone (4c)",
-      "Mappy",
-      "A036"
+      "COTGOD",
+      "T50_Pro",
+      "T50_Pro",
+      "T50"
     ],
     [
-      "ORBYS",
-      "TS16",
-      "touch_serie_16",
-      "TS16"
+      "EIBOARD",
+      "FC_75LED",
+      "InteractiveScreen",
+      "FC_75LED"
     ],
     [
-      "Vcivik",
-      "K11Pro",
-      "K11Pro",
-      "K11Pro"
+      "HUIHUANG",
+      "C3017_ROW",
+      "C3017",
+      "C3017"
     ],
     [
-      "Vcivik",
-      "KT156MAX",
-      "KT156MAX",
-      "KT156MAX"
+      "HUIHUANG",
+      "C3017_US",
+      "C3017",
+      "C3017"
     ],
     [
-      "Xiaomi",
-      "Xiaomi 18 Pro Max",
-      "madrid",
-      "2611FPNFAG"
+      "Hanshow",
+      "HT5",
+      "HT5",
+      "HT5"
     ],
     [
-      "Xiaomi",
-      "Xiaomi 18 Pro Max",
-      "madrid",
-      "2611FPNFAR"
+      "IRIS_OHYAMA",
+      "TM12G1Q74",
+      "TM12G1Q74",
+      "TM12G1Q74"
     ],
     [
-      "Xiaomi",
-      "Xiaomi 18 Pro",
-      "hongkong",
-      "2609BPN61G"
+      "KENSHI",
+      "868EL1B",
+      "868EL1B",
+      "868EL1B"
+    ],
+    [
+      "LOGIC",
+      "LOGIC_L_PAD_ULTRA_NEU",
+      "LOGIC_L_PAD_ULTRA",
+      "LOGIC_L_PAD_ULTRA"
+    ],
+    [
+      "NAUTA",
+      "NET_X3",
+      "NET_X3",
+      "NET_X3"
+    ],
+    [
+      "Oppo",
+      "OPPO A7c",
+      "OP632F",
+      "CPH3037"
+    ],
+    [
+      "VSAP",
+      "VTGR-1001",
+      "VTGR-1001",
+      "VTGR-1001"
     ]
   ]
 }
