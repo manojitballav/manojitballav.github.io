@@ -6311,6 +6311,7 @@ CG Mobile
 CGV (France)
 	Ultimate T8	Ultimate_T8	CGV_Ultimate T8	0
 CHAINWAY
+	C5E	=	=	0
 	C5_EEA	C5	=	0
 	C5_GL	C5	=	0
 	C60	=	=	0
@@ -8952,6 +8953,7 @@ DNA
 	DNA Hubi 2.0	m393gena	~	0
 	DNA Hubi Soundbox	m393vsb_dna	~	0
 	DNA TV-hubi	dctiw384	DNA Android TV	2
+	H618_Pro	=	=	0
 DNS:NET
 	DNSNETB866VW	=	=	0
 DO Mobile
@@ -11222,6 +11224,8 @@ Emporia
 	TAB1A	=	=	0
 	emporiaSMART.4	S4	=	0
 	emporiaSMART.7lite	E7LT	=	0
+Emsym
+	JEM-AW33-23	=	=	0
 Emtec
 	F400	f400	=	0
 	Gaming Android Gem Box	F500	Gem Box F500	0
@@ -13265,6 +13269,7 @@ Gevo
 Gfast
 	MD_97_S464A	=	=	0
 	T-104KC	=	=	0
+	T_104	=	=	0
 	T_106	=	=	0
 Ghia
 	A7LED2	=	=	0
@@ -21606,6 +21611,7 @@ KENSHI
 	8HH1B	=	=	0
 	8HZ1A	=	=	0
 	8HZ1B	=	=	0
+	8HZ2B	=	=	0
 	Armor C1 Max	Armor_C1_Max	~	0
 	Armor C1s	Armor_C1s	~	0
 	Armor H1s	Armor_H1s	~	0
@@ -31505,6 +31511,7 @@ NoonEast
 	Smart TV	longshan	AI PONT	2
 Nordalp
 	Nordalp-X21-Pro	Condor-Pro	NX21EE	0
+	RT8 Pro	phoenix	~	0
 	X6 Pro	raptor	~	0
 Nordic
 	Funpad-10	=	=	0
@@ -32598,6 +32605,7 @@ Oppo
 	A79kt	=	OPPO A79kt	0
 	A79t	A79	OPPO A79t	0
 	A79t	=	OPPO A79t	0
+	A7c	OP632F	CPH3037	0
 	A7n	PCDT00	=	0
 	A7x 中国版	PBBM00	=	0
 	A7x 中国版	PBBT00	=	0
@@ -32859,7 +32867,6 @@ Oppo
 	OPPO A60 5G/ A3 5G	OP5EA7L1	CPH2683	0
 	OPPO A6i 5G	OP5DF5L1	PKW120	0
 	OPPO A74 5G	OP4F39L1	CPH2197	0
-	OPPO A7c	OP632F	CPH3037	0
 	OPPO A95 5G	OP4EB7	PELM00	0
 	OPPO F21 Pro 5G	OP532FL1	CPH2341	0
 	OPPO F27 Pro+ 5G	OP5B19L1	CPH2643	0
@@ -32878,6 +32885,7 @@ Oppo
 	OPPO Pad 5	OP6542L1	OPD2506	1
 	OPPO Pad 6	OP6929L1	OPD2601	1
 	OPPO Pad Air	OP5225	OPD2102	1
+	OPPO Pad Air6c 4G SIM卡版	OP692BL1	OPD2611	1
 	OPPO Pad Neo	OP5DA3L1	OPD2302	1
 	OPPO Pad Neo	OP5DA3L1	OPD2303	1
 	OPPO Reno10 5G	OP5655	PHW110	0
@@ -44071,6 +44079,7 @@ Smart
 	Coral 4	Coral_4	~	0
 	FW503KH	=	=	0
 	Grand	=	=	0
+	KX_T	LH_P26038945	=	0
 	M20	=	=	0
 	M30	=	=	0
 	M50	=	=	0
@@ -50752,6 +50761,7 @@ Urovo
 	DT50 Pro	DT50_Pro	DT50	0
 	DT610	=	=	0
 	DT630	=	=	0
+	DT630 Lite	DT630_Lite	=	0
 	DT66	=	=	0
 	K388 Pro	K388_Pro	=	0
 	P8100	=	=	0
@@ -51270,6 +51280,7 @@ Veidoo
 	Veidoo_S30	=	Veidoo S30	0
 	Veidoo_S40_Pro	=	=	0
 	Veidoo_S50_Pro	=	=	0
+	Veidoo_S60	=	=	0
 	Veidoo_S60_Pro	=	=	0
 Veira
 	Smart TV	alimos	AI PONT	2
@@ -53266,6 +53277,7 @@ Westinghouse
 	WH10S9863232	=	=	2
 Wexler
 	WLT710M	=	=	0
+	embedded_0156	700055435	=	0
 Whisbird
 	S888	=	=	0
 Whitedeer
@@ -58361,6 +58373,7 @@ raemond
 	M70_EEA_A	=	M70	0
 	M70_EEA_B	=	M70	0
 	M70_ROW_A	=	M70	0
+	M70_ROW_B	=	M70	0
 	M70_US_A	=	M70	0
 	M70_US_B	=	M70	0
 	M90_EEA_B	=	M90	0
@@ -58370,6 +58383,7 @@ raemond
 	M90_MAX_ROW	=	M90_MAX	0
 	M90_MAX_US	=	M90 MAX	0
 	M90_MAX_US	=	M90_MAX	0
+	M90_ROW_B	=	M90	0
 	M90_US_B	=	M90	0
 	S90_ROW_BND	=	S90	0
 	T30_ROW	=	T30	0

@@ -1,78 +1,90 @@
 {
-  "lastUpdated": "2026-12-30",
-  "newDevicesCount": 12,
+  "lastUpdated": "2026-12-31",
+  "newDevicesCount": 14,
   "newDevices": [
     [
-      "BMobile",
-      "ORBIT_MAX_TG07",
-      "ORBIT_MAX",
-      "ORBIT_MAX"
+      "CHAINWAY",
+      "C5E",
+      "C5E",
+      "C5E"
     ],
     [
-      "COTGOD",
-      "T50_Pro",
-      "T50_Pro",
-      "T50"
+      "DNA",
+      "H618_Pro",
+      "H618_Pro",
+      "H618_Pro"
     ],
     [
-      "EIBOARD",
-      "FC_75LED",
-      "InteractiveScreen",
-      "FC_75LED"
+      "Emsym",
+      "JEM-AW33-23",
+      "JEM-AW33-23",
+      "JEM-AW33-23"
     ],
     [
-      "HUIHUANG",
-      "C3017_ROW",
-      "C3017",
-      "C3017"
-    ],
-    [
-      "HUIHUANG",
-      "C3017_US",
-      "C3017",
-      "C3017"
-    ],
-    [
-      "Hanshow",
-      "HT5",
-      "HT5",
-      "HT5"
-    ],
-    [
-      "IRIS_OHYAMA",
-      "TM12G1Q74",
-      "TM12G1Q74",
-      "TM12G1Q74"
+      "Gfast",
+      "T_104",
+      "T_104",
+      "T_104"
     ],
     [
       "KENSHI",
-      "868EL1B",
-      "868EL1B",
-      "868EL1B"
+      "8HZ2B",
+      "8HZ2B",
+      "8HZ2B"
     ],
     [
-      "LOGIC",
-      "LOGIC_L_PAD_ULTRA_NEU",
-      "LOGIC_L_PAD_ULTRA",
-      "LOGIC_L_PAD_ULTRA"
-    ],
-    [
-      "NAUTA",
-      "NET_X3",
-      "NET_X3",
-      "NET_X3"
+      "Nordalp",
+      "RT8 Pro",
+      "phoenix",
+      "RT8 Pro"
     ],
     [
       "Oppo",
-      "OPPO A7c",
+      "A7c",
       "OP632F",
       "CPH3037"
     ],
     [
-      "VSAP",
-      "VTGR-1001",
-      "VTGR-1001",
-      "VTGR-1001"
+      "Oppo",
+      "OPPO Pad Air6c 4G SIM卡版",
+      "OP692BL1",
+      "OPD2611"
+    ],
+    [
+      "Smart",
+      "KX_T",
+      "LH_P26038945",
+      "LH_P26038945"
+    ],
+    [
+      "Urovo",
+      "DT630 Lite",
+      "DT630_Lite",
+      "DT630_Lite"
+    ],
+    [
+      "Veidoo",
+      "Veidoo_S60",
+      "Veidoo_S60",
+      "Veidoo_S60"
+    ],
+    [
+      "Wexler",
+      "embedded_0156",
+      "700055435",
+      "700055435"
+    ],
+    [
+      "raemond",
+      "M70_ROW_B",
+      "M70_ROW_B",
+      "M70"
+    ],
+    [
+      "raemond",
+      "M90_ROW_B",
+      "M90_ROW_B",
+      "M90"
     ]
   ]
 }
