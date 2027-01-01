@@ -26264,6 +26264,7 @@ Logic Mobility
 	L57	Logic_L57	Logic L57	0
 	L5G	=	=	0
 	L63A	=	LOGIC L63	0
+	L65A	=	=	0
 	L66	=	=	0
 	L66 LITE	L66_LITE	~	0
 	L66 PRO	L66_PRO	LOGIC L66 PRO	0
@@ -27934,6 +27935,7 @@ Meizu
 	Mblu 21	MEIZU_mblu	~	0
 	Mblu 22	MEIZU_Mblu22	~	0
 	Mblu 22 Pro	MEIZU_Mblu22Pro	~	0
+	Mblu 23 Pro	meizu_Mblu23Pro	~	0
 	Meizu 6T	Meizu6T	~	0
 	Meizu S6	MeizuS6	M712C	0
 	Meizu S6	MeizuS6	~	0
@@ -53672,6 +53674,7 @@ WirelessGate
 Wise-Tech
 	NOTE17PROMAX	=	=	0
 	NOTE26	=	=	0
+	NOTE_17_PRO_MAX	=	=	0
 	P19	=	=	0
 	P33	=	=	0
 	P33Lite	=	=	0
@@ -54675,6 +54678,7 @@ YesTeL
 	X8_EEA	=	X8	0
 	X9_EEA	=	=	0
 	X9_US	=	=	0
+	Y8	=	=	0
 	Y9	=	=	0
 Yettel
 	MediaBox	MediaBox_B866V2	~	3

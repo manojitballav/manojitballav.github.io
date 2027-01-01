@@ -1,90 +1,30 @@
 {
-  "lastUpdated": "2026-12-31",
-  "newDevicesCount": 14,
+  "lastUpdated": "2027-01-01",
+  "newDevicesCount": 4,
   "newDevices": [
     [
-      "CHAINWAY",
-      "C5E",
-      "C5E",
-      "C5E"
+      "Logic Mobility",
+      "L65A",
+      "L65A",
+      "L65A"
     ],
     [
-      "DNA",
-      "H618_Pro",
-      "H618_Pro",
-      "H618_Pro"
+      "Meizu",
+      "Mblu 23 Pro",
+      "meizu_Mblu23Pro",
+      "Mblu 23 Pro"
     ],
     [
-      "Emsym",
-      "JEM-AW33-23",
-      "JEM-AW33-23",
-      "JEM-AW33-23"
+      "Wise-Tech",
+      "NOTE_17_PRO_MAX",
+      "NOTE_17_PRO_MAX",
+      "NOTE_17_PRO_MAX"
     ],
     [
-      "Gfast",
-      "T_104",
-      "T_104",
-      "T_104"
-    ],
-    [
-      "KENSHI",
-      "8HZ2B",
-      "8HZ2B",
-      "8HZ2B"
-    ],
-    [
-      "Nordalp",
-      "RT8 Pro",
-      "phoenix",
-      "RT8 Pro"
-    ],
-    [
-      "Oppo",
-      "A7c",
-      "OP632F",
-      "CPH3037"
-    ],
-    [
-      "Oppo",
-      "OPPO Pad Air6c 4G SIM卡版",
-      "OP692BL1",
-      "OPD2611"
-    ],
-    [
-      "Smart",
-      "KX_T",
-      "LH_P26038945",
-      "LH_P26038945"
-    ],
-    [
-      "Urovo",
-      "DT630 Lite",
-      "DT630_Lite",
-      "DT630_Lite"
-    ],
-    [
-      "Veidoo",
-      "Veidoo_S60",
-      "Veidoo_S60",
-      "Veidoo_S60"
-    ],
-    [
-      "Wexler",
-      "embedded_0156",
-      "700055435",
-      "700055435"
-    ],
-    [
-      "raemond",
-      "M70_ROW_B",
-      "M70_ROW_B",
-      "M70"
-    ],
-    [
-      "raemond",
-      "M90_ROW_B",
-      "M90_ROW_B",
-      "M90"
+      "YesTeL",
+      "Y8",
+      "Y8",
+      "Y8"
     ]
   ]
 }
