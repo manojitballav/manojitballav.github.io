@@ -1,30 +1,96 @@
 {
-  "lastUpdated": "2027-01-01",
-  "newDevicesCount": 4,
+  "lastUpdated": "2027-01-02",
+  "newDevicesCount": 15,
   "newDevices": [
     [
-      "Logic Mobility",
-      "L65A",
-      "L65A",
-      "L65A"
+      "ACE France",
+      "buzz 9 Prime",
+      "buzz_9_Prime",
+      "buzz 9 Prime"
     ],
     [
-      "Meizu",
-      "Mblu 23 Pro",
-      "meizu_Mblu23Pro",
-      "Mblu 23 Pro"
+      "AGM Mobile",
+      "AGM_P2_ACTIVE",
+      "AGM_P2_2027",
+      "AGM_P2_2027"
     ],
     [
-      "Wise-Tech",
-      "NOTE_17_PRO_MAX",
-      "NOTE_17_PRO_MAX",
-      "NOTE_17_PRO_MAX"
+      "AGM Mobile",
+      "AGM_P4",
+      "AGM_PAD_P5",
+      "AGM_PAD_P5"
     ],
     [
-      "YesTeL",
-      "Y8",
-      "Y8",
-      "Y8"
+      "Condor",
+      "TB115",
+      "PAD_11",
+      "PAD 11"
+    ],
+    [
+      "Coolpad",
+      "Franko A04",
+      "K23",
+      "A04"
+    ],
+    [
+      "Honor",
+      "HONOR Play20C",
+      "HNMEL-S1",
+      "MEL-LX3X"
+    ],
+    [
+      "Littlepepper",
+      "XTM20",
+      "XTM20",
+      "XTM20"
+    ],
+    [
+      "Littlepepper",
+      "XTM31",
+      "XTM31",
+      "XTM31"
+    ],
+    [
+      "NX(Dubai)",
+      "S6102",
+      "NX4001",
+      "S6102"
+    ],
+    [
+      "Nubia",
+      "nubia X1101",
+      "P616T04",
+      "X1101"
+    ],
+    [
+      "Philips",
+      "Note 18",
+      "Note_18",
+      "Note 18"
+    ],
+    [
+      "Pulsaris",
+      "Pulsaris Pro",
+      "Pulsaris_Pro",
+      "Pulsaris Pro"
+    ],
+    [
+      "START",
+      "SH6670US",
+      "SH6670US",
+      "SH6670US"
+    ],
+    [
+      "TCH(Timeless Connection Hero)",
+      "C21",
+      "C21",
+      "C21"
+    ],
+    [
+      "TCH(Timeless Connection Hero)",
+      "G5",
+      "G5",
+      "G5"
     ]
   ]
 }

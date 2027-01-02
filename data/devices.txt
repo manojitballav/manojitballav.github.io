@@ -162,6 +162,7 @@ ACE France
 	buzz 8 Prime	buzz_8_Prime	~	0
 	buzz 8 Pro	buzz_8_Pro	~	0
 	buzz 8 Pro Plus	buzz_8_Pro_Plus	~	0
+	buzz 9 Prime	buzz_9_Prime	~	0
 	buzz Neo 5G	buzz_Neo_5G	~	0
 ACER_ALTOS
 	ALTOS_EZA	=	=	0
@@ -271,7 +272,9 @@ AGM Mobile
 	AGM_H_MAX	=	=	0
 	AGM_NOTE_N2	=	=	0
 	AGM_Note_N1	=	=	0
+	AGM_P2_ACTIVE	AGM_P2_2027	=	0
 	AGM_P3_COMPACT_EEA	AGM_P3_COMPACT	=	0
+	AGM_P4	AGM_PAD_P5	=	0
 	AGM_PAD_P1	=	=	0
 	AGM_PAD_P2	=	=	0
 	AGM_PAD_P2W_EEA	AGM_PAD_P2_ACTIVE	AGM_PAD_P2W	0
@@ -7798,6 +7801,7 @@ Condor
 	TB105L	=	=	0
 	TB109L	=	=	0
 	TB113	PAD_10	PAD 10	1
+	TB115	PAD_11	PAD 11	1
 	TB716	=	=	0
 	TB717G	=	=	0
 	TB717G_8_1	TB717G	=	0
@@ -8142,6 +8146,7 @@ Coolpad
 	E561	=	Coolpad E561	0
 	Flo	7560T	Coolpad Flo	0
 	Forward_EVOLVE	=	=	0
+	Franko A04	K23	A04	0
 	Idea ULTRA	Coolpad7295S	~	0
 	K17	K17E	~	0
 	K23	=	=	0
@@ -16968,6 +16973,7 @@ Honor
 	HONOR Play20C	HNMEL-S	MEL-LX2	0
 	HONOR Play20C	HNMEL-S	MEL-LX3	0
 	HONOR Play20C	HNMEL-S1	MEL-LX2X	0
+	HONOR Play20C	HNMEL-S1	MEL-LX3X	0
 	HONOR Play9A	HNGFY-M	GFY-LX3	0
 	HONOR Play9C	HNNIC-M1	NIC-LX3P	0
 	HONOR X5	HNVNA-M	VNA-LX2	0
@@ -26242,6 +26248,8 @@ LiteTEL
 	X30	=	=	0
 Littlepepper
 	XTM10	=	=	0
+	XTM20	=	=	0
+	XTM31	=	=	0
 Logic Instrument
 	FieldBook E1	FieldBook_E1	=	0
 	Fieldbook F1	lifbf1	Logic Instrument Fieldbook F1	0
@@ -30839,6 +30847,7 @@ NW(NORWIN)
 NX(Dubai)
 	NXE5001	NX_NXE5001	GS6806	0
 	NXE5001	NX_NXE5001	~	0
+	S6102	NX4001	~	0
 NYX Mobile
 	A1	NYX_A1	=	0
 	ARGON	=	=	0
@@ -31569,6 +31578,7 @@ Nubia
 	Z2472	P606F20	~	0
 	nubia Focus	P616F03	Z2455	0
 	nubia Fold	Z9900S	A502ZT	0
+	nubia X1101	P616T04	X1101	0
 	nubia_NB1001	nubia_NB1001-UN	~	0
 	红魔10 Air	PQ83A06	NX779J	0
 Nubio_Lite
@@ -34920,6 +34930,7 @@ Philips
 	Mediasuite	PH8M_HE_5596	TPM181HE	0
 	Mediasuite	PH8M_HE_5596	TPM191HN	0
 	NeoViu D1	GMP	~	0
+	Note 18	Note_18	~	0
 	OmniTab 1	T8010	=	0
 	PFT6130	umeda	~	0
 	PHILIPS	TLE722G	=	0
@@ -36446,6 +36457,7 @@ Proximus
 Pulsaris
 	Fresh	=	=	0
 	Pluma	=	=	0
+	Pulsaris Pro	Pulsaris_Pro	~	0
 Punos
 	Punos X10	PTX1022G	X10 Tablet	1
 	Punos X8 PTX822G	PTX822G	X8 Tablet	1
@@ -38870,6 +38882,7 @@ STARSHINE
 START
 	SH4651	=	=	0
 	SH6670	=	=	0
+	SH6670US	=	=	0
 	Start S	Start_S	~	0
 STARTMOBIS
 	START24	=	=	0
@@ -45903,6 +45916,8 @@ TBC (TW)
 	TATV-8000	TATV_8000	~	0
 	TATV_8000	=	TATV-8000	0
 TCH(Timeless Connection Hero)
+	C21	=	=	0
+	G5	=	=	0
 	NEO	=	=	0
 	ONE	=	=	0
 	ONE Lite	ONE_Lite	~	0
